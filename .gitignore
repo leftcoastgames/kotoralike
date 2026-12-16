@@ -23,3 +23,6 @@ obsidian/
 # ── Secrets (NEVER commit) ──────────────────────────────────
 .env
 deploy.local.json
+
+# ── Obsidian UI state (machine-local) ───────────────────────
+.obsidian/workspace.json
