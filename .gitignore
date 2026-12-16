@@ -1,0 +1,25 @@
+# ── Godot ────────────────────────────────────────────────────
+.godot/
+*.translation
+export_presets.cfg.local
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+
+# ── Node ─────────────────────────────────────────────────────
+node_modules/
+
+# ── Editor / OS cruft ────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+obsidian/
+
+# ── Secrets (NEVER commit) ──────────────────────────────────
+.env
+deploy.local.json

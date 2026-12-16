@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="CutsceneData" load_steps=2 format=3]
+
+; mutiny_opening — the cold-open spine, serialized from Ch12 §12's worked
+; example (the canonical COLD_OPEN, FLOW door, skippable: false).
+; R21 re-derivation: r20 export lacked the file; steps/marks transcribed
+; from the chapter, spelling unified (start_dialogue, R21 C-5).
+
+[ext_resource type="Script" path="res://src/data/cutscene_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"cutscene.mutiny_opening"
+skippable = false
+steps = [{
+    "kind": "letterbox", "on": true
+}, {
+    "kind": "shot", "framing": "wide", "duration": 2.0, "transition": "BLEND"
+}, {
+    "kind": "stage", "actors": [{"who": "npc.captain", "mark": "mark.bridge"}, {"who": "actor.player", "mark": "mark.bunk"}]
+}, {
+    "kind": "line", "speaker": "npc.captain", "text_key": "mutiny.opening.1", "delay": 0.0
+}, {
+    "kind": "anim", "who": "npc.mutineer", "choreo_id": "choreo.draw_sidearm"
+}, {
+    "kind": "line", "speaker": "npc.mutineer", "text_key": "mutiny.opening.2", "delay": 0.5
+}, {
+    "kind": "effect", "effects": [{"effect": "flag_set", "scope": "global", "id": "mutiny.open", "value": true}]
+}, {
+    "kind": "wait", "duration": 1.0
+}, {
+    "kind": "fade", "to": "BLACK", "hold": true
+}, {
+    "kind": "terminator", "exit": "start_dialogue", "convo": "mutiny_cold_open", "npc": "npc.mutineer"
+}]
+marks = {
+    "mark.bridge": {"position": Vector3(0, 0, 4), "facing": 180.0},
+    "mark.bunk": {"position": Vector3(-2, 0, -2), "facing": 0.0},
+    "mark.hatch": {"position": Vector3(3, 0, 6), "facing": 90.0}
+}

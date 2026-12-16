@@ -1,0 +1,305 @@
+{
+    "format_version": 2,
+    "encryption": null,
+    "payload_sha256": "1b430ac0898d64b9ec6860e0a88d1bf1ff80332cc2a18dbd5be6dd7d2f0f85c8",
+    "meta": {
+        "save_id": "slice_first_planet",
+        "kind": "AUTO",
+        "trigger": "cutscene_terminator",
+        "slot": "auto_1"
+    },
+    "payload": {
+        "clock": {
+            "tick_index": 0,
+            "run_seed": 20261123,
+            "rng_counters": {}
+        },
+        "party": {
+            "active": [
+                "actor.player"
+            ],
+            "bench": [],
+            "leader": "actor.player",
+            "stances": {
+                "actor.player": 0
+            },
+            "solo_mode": false,
+            "auto_level": {},
+            "flags": {}
+        },
+        "sheets": {
+            "actor.player": {
+                "id": "actor.player",
+                "display": "The Captain",
+                "level": 1,
+                "xp": 0,
+                "stats": {
+                    "PHYSICAL": 14,
+                    "SPATIAL": 12,
+                    "INTRAPERSONAL": 10,
+                    "INTERPERSONAL": 12,
+                    "LOGICAL": 13,
+                    "NATURAL": 16,
+                    "MUSICAL": 10,
+                    "LINGUISTIC": 10
+                },
+                "learned": [],
+                "spent_stat_points": [],
+                "pending_picks": [],
+                "vp_frac": 1.0,
+                "battery_segments": 6,
+                "armed": {},
+                "weapon_id": "item.torchsword",
+                "initiative": 0,
+                "queue": [],
+                "current_target": "",
+                "stealth_mode": 0,
+                "move_mode": "walk",
+                "perceived": {},
+                "position": [
+                    0.0,
+                    0.0,
+                    4.19999980926514
+                ],
+                "nav_target": []
+            }
+        },
+        "world_actors": {
+            "raider_bunk": {
+                "vp": 30,
+                "dead": false,
+                "position": [
+                    2.5,
+                    0.0,
+                    1.5
+                ],
+                "nav_target": []
+            }
+        },
+        "packs": [
+            {
+                "pack_id": "pack.core",
+                "version": "1.0.0"
+            }
+        ],
+        "inventory": {
+            "records": {},
+            "containers": {
+                "fixed_locker_a": {
+                    "contents": {
+                        "fixed": [
+                            {
+                                "item": "item.medpac",
+                                "count": 2
+                            },
+                            {
+                                "item": "item.parts",
+                                "count": 3
+                            }
+                        ]
+                    },
+                    "resolved": false,
+                    "emptied": false
+                },
+                "weighted_locker_b": {
+                    "contents": {
+                        "table": [
+                            {
+                                "item": "item.chem_vial",
+                                "weight": 60,
+                                "count": 1
+                            },
+                            {
+                                "item": "item.reflex_coil",
+                                "weight": 30,
+                                "count": 1
+                            },
+                            {
+                                "item": "item.torch_upgr",
+                                "weight": 10,
+                                "count": 1
+                            }
+                        ]
+                    },
+                    "resolved": false,
+                    "emptied": false
+                },
+                "locker_a": {
+                    "contents": {
+                        "fixed": [
+                            {
+                                "item": "item.medpac",
+                                "count": 2
+                            },
+                            {
+                                "item": "item.parts",
+                                "count": 3
+                            }
+                        ]
+                    },
+                    "resolved": false,
+                    "emptied": false
+                },
+                "locker_b": {
+                    "contents": {
+                        "table": [
+                            {
+                                "item": "item.chem_vial",
+                                "weight": 60,
+                                "count": 1
+                            },
+                            {
+                                "item": "item.reflex_coil",
+                                "weight": 30,
+                                "count": 1
+                            }
+                        ]
+                    },
+                    "resolved": false,
+                    "emptied": false
+                }
+            }
+        },
+        "equipment": {
+            "assignments": {}
+        },
+        "interaction": {
+            "discovered": {},
+            "stations_enabled": {}
+        },
+        "watches": {
+            "consumed": {}
+        },
+        "choice_memory": {
+            "store": {
+                "global": {
+                    "mutiny.stance": "CHOICE.MUTINY.LOYALIST",
+                    "mutiny.supporters": 1
+                }
+            },
+            "enums": {
+                "mutiny.stance": [
+                    "CHOICE.MUTINY.LOYALIST",
+                    "CHOICE.MUTINY.REBEL",
+                    "CHOICE.MUTINY.STAND_DOWN"
+                ]
+            }
+        },
+        "world": {
+            "current_area": "spire.bunk_room",
+            "diffs": {
+                "spire.bunk_room": {
+                    "killed": [],
+                    "looted": {},
+                    "moved": {},
+                    "triggered_once": [],
+                    "doors": {},
+                    "reaction_fired": []
+                }
+            },
+            "loaded_enter_done": {
+                "spire.bunk_room": true
+            }
+        },
+        "encounters": {
+            "active_waves": [],
+            "anchors": {}
+        },
+        "cutscene": {
+            "cursor": {},
+            "playing": false,
+            "entered_from": ""
+        },
+        "chargen": {
+            "stats": {
+                "PHYSICAL": 16,
+                "SPATIAL": 14,
+                "INTRAPERSONAL": 9,
+                "INTERPERSONAL": 8,
+                "LOGICAL": 12,
+                "NATURAL": 15,
+                "MUSICAL": 9,
+                "LINGUISTIC": 8
+            },
+            "spent": 30,
+            "name": "Vess",
+            "appearance": "appearance.torchline",
+            "difficulty": "STANDARD",
+            "confirmed": true
+        },
+        "credits": {
+            "seen": {
+                "music.spire_beds": true
+            }
+        },
+        "sim": {
+            "clock": {
+                "tick_index": 0,
+                "run_seed": 20261123,
+                "rng_counters": {}
+            },
+            "party": {
+                "active": [
+                    "actor.player"
+                ],
+                "bench": [],
+                "leader": "actor.player",
+                "stances": {
+                    "actor.player": 0
+                },
+                "solo_mode": false,
+                "auto_level": {},
+                "flags": {}
+            },
+            "sheets": {
+                "actor.player": {
+                    "id": "actor.player",
+                    "display": "The Captain",
+                    "level": 1,
+                    "xp": 0,
+                    "stats": {
+                        "PHYSICAL": 14,
+                        "SPATIAL": 12,
+                        "INTRAPERSONAL": 10,
+                        "INTERPERSONAL": 12,
+                        "LOGICAL": 13,
+                        "NATURAL": 16,
+                        "MUSICAL": 10,
+                        "LINGUISTIC": 10
+                    },
+                    "learned": [],
+                    "spent_stat_points": [],
+                    "pending_picks": [],
+                    "vp_frac": 1.0,
+                    "battery_segments": 6,
+                    "armed": {},
+                    "weapon_id": "item.torchsword",
+                    "initiative": 0,
+                    "queue": [],
+                    "current_target": "",
+                    "stealth_mode": 0,
+                    "move_mode": "walk",
+                    "perceived": {},
+                    "position": [
+                        0.0,
+                        0.0,
+                        4.19999980926514
+                    ],
+                    "nav_target": []
+                }
+            },
+            "world_actors": {
+                "raider_bunk": {
+                    "vp": 30,
+                    "dead": false,
+                    "position": [
+                        2.5,
+                        0.0,
+                        1.5
+                    ],
+                    "nav_target": []
+                }
+            }
+        }
+    }
+}

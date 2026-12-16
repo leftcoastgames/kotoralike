@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SfxCue" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://examples/audio/sfx_cue.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"sfx.reignition_sparker"
+bus = &"SFX"
+streams_by_tier = {
+"BASE": "res://content/audio/sfx/sparker_strike_flac",
+"MOS_3_5": "res://content/audio/sfx/sparker_strike_clean_flac",
+"CRITICAL": "res://content/audio/sfx/sparker_strike_overload_flac"
+}
+positional = true
+loop = false
+rate_cap = 3
+retrigger_policy = &"replace_oldest"
+sync_sequence = &"seq.reignition_draw"

@@ -1,0 +1,130 @@
+{
+  "$comment": "companion_roster.json \u2014 roster seed (spec Chapter 4 \u00a72; D-28/D-54). Roster entries carry creature data, starting abilities, recommended_for paths, stat_growth_order, joined_at flags. R21 re-derivation: r20 export lacked the file.",
+  "schema_version": 1,
+  "roster": [
+    {
+      "id": "actor.player",
+      "display": "The Captain",
+      "stats": {
+        "PHYSICAL": 10,
+        "SPATIAL": 10,
+        "INTRAPERSONAL": 10,
+        "INTERPERSONAL": 10,
+        "LOGICAL": 10,
+        "NATURAL": 10,
+        "MUSICAL": 10,
+        "LINGUISTIC": 10
+      },
+      "starting_abilities": [],
+      "recommended_for": [],
+      "stat_growth_order": [],
+      "joined_at": true,
+      "leader_eligible": true
+    },
+    {
+      "id": "npc.witch",
+      "display": "The Witch",
+      "stats": {
+        "PHYSICAL": 10,
+        "SPATIAL": 12,
+        "INTRAPERSONAL": 14,
+        "INTERPERSONAL": 12,
+        "LOGICAL": 10,
+        "NATURAL": 16,
+        "MUSICAL": 10,
+        "LINGUISTIC": 10
+      },
+      "starting_abilities": [
+        "ability.overload_sheath"
+      ],
+      "recommended_for": [
+        "tree.torches_and_thorns"
+      ],
+      "stat_growth_order": [
+        "NATURAL",
+        "INTRAPERSONAL",
+        "SPATIAL"
+      ],
+      "joined_at": false,
+      "leader_eligible": true
+    },
+    {
+      "id": "npc.commissar",
+      "display": "The Commissar",
+      "stats": {
+        "PHYSICAL": 16,
+        "SPATIAL": 10,
+        "INTRAPERSONAL": 10,
+        "INTERPERSONAL": 12,
+        "LOGICAL": 10,
+        "NATURAL": 8,
+        "MUSICAL": 8,
+        "LINGUISTIC": 10
+      },
+      "starting_abilities": [
+        "ability.basic_strike"
+      ],
+      "recommended_for": [
+        "tree.soldier"
+      ],
+      "stat_growth_order": [
+        "PHYSICAL",
+        "INTERPERSONAL"
+      ],
+      "joined_at": false,
+      "leader_eligible": true
+    },
+    {
+      "id": "npc.doctor",
+      "display": "The Doctor",
+      "stats": {
+        "PHYSICAL": 10,
+        "SPATIAL": 10,
+        "INTRAPERSONAL": 14,
+        "INTERPERSONAL": 14,
+        "LOGICAL": 12,
+        "NATURAL": 12,
+        "MUSICAL": 10,
+        "LINGUISTIC": 10
+      },
+      "starting_abilities": [],
+      "recommended_for": [
+        "tree.scientist"
+      ],
+      "stat_growth_order": [
+        "INTERPERSONAL",
+        "INTRAPERSONAL",
+        "LOGICAL"
+      ],
+      "joined_at": false,
+      "leader_eligible": true
+    },
+    {
+      "id": "npc.engineer",
+      "display": "The Engineer",
+      "stats": {
+        "PHYSICAL": 12,
+        "SPATIAL": 14,
+        "INTRAPERSONAL": 10,
+        "INTERPERSONAL": 10,
+        "LOGICAL": 16,
+        "NATURAL": 10,
+        "MUSICAL": 10,
+        "LINGUISTIC": 10
+      },
+      "starting_abilities": [
+        "ability.sparking_iron"
+      ],
+      "recommended_for": [
+        "tree.engineer"
+      ],
+      "stat_growth_order": [
+        "LOGICAL",
+        "SPATIAL",
+        "PHYSICAL"
+      ],
+      "joined_at": false,
+      "leader_eligible": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "$comment": "reference_ladder.json \u2014 the reference encounter set (spec Chapter 8 \u00a711; D-86, ships per rev 3). The balance harness's calibration input: cells run headless in CI at 10k runs; win-rate bands 85\u201395% standard/competent-build (Ch2 \u00a712). R21 re-derivation: r20 export lacked the file; ladder per Ch8 \u00a711's tier bands.",
+  "schema_version": 1,
+  "rungs": [
+    {
+      "id": "enc.docks_single_mook",
+      "tier": 0,
+      "party_level": 1,
+      "creatures": [
+        "cre.mook_raider"
+      ],
+      "count": 1,
+      "win_band": [
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "id": "enc.docks_pair",
+      "tier": 1,
+      "party_level": 1,
+      "creatures": [
+        "cre.mook_raider"
+      ],
+      "count": 2,
+      "win_band": [
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "id": "enc.spire patrol",
+      "tier": 1,
+      "party_level": 2,
+      "creatures": [
+        "cre.mook_raider",
+        "cre.mook_raider"
+      ],
+      "count": 2,
+      "win_band": [
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "id": "enc.docks_elite",
+      "tier": 2,
+      "party_level": 3,
+      "creatures": [
+        "cre.elite_bruiser"
+      ],
+      "count": 1,
+      "win_band": [
+        0.8,
+        0.95
+      ]
+    },
+    {
+      "id": "enc.docks_elite_plus_pair",
+      "tier": 3,
+      "party_level": 4,
+      "creatures": [
+        "cre.elite_bruiser",
+        "cre.mook_raider"
+      ],
+      "count": 3,
+      "win_band": [
+        0.8,
+        0.95
+      ]
+    }
+  ]
+}

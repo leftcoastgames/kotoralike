@@ -1,0 +1,36 @@
+; ability.soldier_t1_b — Braced Volley (D-55 soldier tree, tier node). [P] PLACEHOLDER CONTENT
+; (r40 content pass): name + tuning are working values; the Chapter-16
+; final pass replaces them. Ids are pinned (trees/saves/tests).
+
+[gd_resource type="Resource" script_class="AbilityData" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/damage_profile.gd" id="2"]
+[ext_resource type="Script" path="res://src/data/arming_trigger.gd" id="4"]
+
+[sub_resource type="Resource" id="dmg"]
+script = ExtResource("2")
+base = 7
+type = &"energy"
+
+[sub_resource type="Resource" id="trg_arm"]
+script = ExtResource("4")
+event = 1
+threshold = 0
+
+[resource]
+script = ExtResource("1")
+id = &"ability.soldier_t1_b"
+name_key = &"ability.soldier_t1_b"
+type = 2
+tags = [&"ranged"]
+is_weapon_attack = true
+attack_stats = []
+defense_stats = []
+mods = 0
+damage = SubResource("dmg")
+effects = []
+arming_triggers = [SubResource("trg_arm")]
+starts_armed = false
+telegraphed = false
+recommended_for = []

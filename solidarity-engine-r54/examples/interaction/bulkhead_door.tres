@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="Interactable" load_steps=3 format=3]
+
+; bulkhead_door — SERIALIZED ILLUSTRATION of the canonical worked example
+; (spec Chapter 10 §5): a sealed bulkhead behind a [Spatial, Logical] gate
+; at threshold 14 (D-90 rev 2: a PURE THRESHOLD — dice live in combat
+; only; D-91 rev 2: nothing to re-roll). On Ch.5 §8's bands, 14 = a
+; creation specialist or mid-game growth: Spatial 14 / Logical 12 passes
+; on Spatial; Spatial 12 / Logical 13 does not — today (the +1 growth
+; picks at levels 4/8/12/16/20 re-open it later). The prompt shows the
+; requirement ("Spatial or Logical 14 — locked"), never odds.
+; Also bashable (D-92 rev 2): INSTANT SUCCESS, no roll — the price is
+; KotOR 2-style random breakage (bash_breaks items at FB-INT-07, drawn
+; from stream(container, "bash"); key items never break; K2 loot tables
+; declined — contents stay authored) plus noise (FB-INT-05): the threshold
+; earns the intact, quiet open; force wakes the room and the shards.
+
+[ext_resource type="Script" path="res://src/data/interactable.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/world_gate.gd" id="2"]
+
+[sub_resource type="Resource" id="lock"]
+script = ExtResource("2")
+id = &"bulkhead.slice"
+stat_pair = [&"SPATIAL", &"LOGICAL"]
+threshold = 14
+pool = 0
+
+[resource]
+script = ExtResource("1")
+id = &"bulkhead_door_a3"
+kind = 0
+prompt_key = &"prompt.slice"
+usepoint = {position = Vector3(12.5, 0, -40.0), facing = 0.0}
+lock = SubResource("lock")
+service_gate = null
+effects = [{effect = "open_door"}, {effect = "flag_set", id = "bulkhead.sliced", value = true}]
+concealed = {}
+bashable = true
+once = false
+linked_to = {}

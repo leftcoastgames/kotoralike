@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CreatureData" load_steps=2 format=3]
+
+; cre.boarder_raider — the Spire bunk-room opponent (THE-SPIRE.md Phase 1).
+; Mook-tier boarder: one basic strike per tick, VP from data (D-43).
+
+[ext_resource type="Script" path="res://src/data/creature_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"cre.boarder_raider"
+name_key = &"cre.boarder_raider"
+stats = {
+"PHYSICAL": 10, "SPATIAL": 10, "INTRAPERSONAL": 10, "INTERPERSONAL": 10,
+"LOGICAL": 10, "NATURAL": 10, "MUSICAL": 10, "LINGUISTIC": 10
+}
+vp = 30
+weapon = &"item.torchsword"
+bt_tree = &"bt.aggressive_default"
+battery = false
+threat_params = {}
+drops = [{
+"item": "item.medpac", "weight": 40, "count": 1
+}, {
+"item": "item.parts", "weight": 60, "count": 2
+}]
+xp_bounty = 40
+perception = {"sight_radius": 12.0, "hearing_radius": 6.0}

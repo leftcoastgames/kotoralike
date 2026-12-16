@@ -1,0 +1,6348 @@
+{
+  "comment": "Index-only: id -> locations in the inline corpus register. No decision text duplicated (R21 tools contract).",
+  "index": {
+    "D-009": {
+      "id": "D-9",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 34
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 35
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 36
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 37
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 62
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 280
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 91
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 250
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 3
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 171
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 254
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 34
+      }
+    },
+    "D-014": {
+      "id": "D-14",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 37
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 87
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 77
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 83
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 117
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 37
+      }
+    },
+    "D-015": {
+      "id": "D-15",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 38
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 39
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 58
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 85
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 13
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 23
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 38
+      }
+    },
+    "D-016": {
+      "id": "D-16",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 40
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 81
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 85
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 169
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 13
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 101
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 66
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 40
+      }
+    },
+    "D-142": {
+      "id": "D-142",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 42
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 62
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 280
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 282
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 90
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 43
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 64
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 80
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 237
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 250
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 171
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 254
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 132
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 163
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 42
+      }
+    },
+    "D-153": {
+      "id": "D-153",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 42
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 283
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 173
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 42
+      }
+    },
+    "D-023": {
+      "id": "D-23",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 42
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 60
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 283
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 173
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 157
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 84
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 41
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 53
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 109
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 72
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 42
+      }
+    },
+    "D-150": {
+      "id": "D-150",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 43
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 282
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 93
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 99
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 183
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 48
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 50
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 61
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 146
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 240
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 241
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 252
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 143
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 106
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 162
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 29
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 30
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 53
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 13
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 43
+      }
+    },
+    "D-148": {
+      "id": "D-148",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 44
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 282
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 154
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 145
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 237
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 53
+          }
+        ],
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 94
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 142
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 252
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 50
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 114
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 137
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 139
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 209
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 256
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 69
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 139
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 13
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 145
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 44
+      }
+    },
+    "D-074": {
+      "id": "D-74",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 54
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 282
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 66
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 116
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 253
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 18
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 43
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 50
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 54
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 65
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 115
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 138
+          }
+        ],
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 186
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 67
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 18
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 37
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 117
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 137
+          },
+          {
+            "file": "14-animation.md",
+            "line": 112
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 54
+      }
+    },
+    "D-038": {
+      "id": "D-38",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 59
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 250
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 100
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 109
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 165
+          }
+        ],
+        "rev 1": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 280
+          }
+        ],
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 91
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 161
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 169
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 171
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 9
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 75
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 59
+      }
+    },
+    "D-028": {
+      "id": "D-28",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 61
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 280
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 15
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 160
+          }
+        ],
+        "base": [
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 11
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 15
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 61
+      }
+    },
+    "D-031": {
+      "id": "D-31",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 64
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 65
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 85
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 3
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 63
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 113
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 3
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 88
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 64
+      }
+    },
+    "D-034": {
+      "id": "D-34",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 67
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 29
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 57
+          }
+        ],
+        "rev 3": [
+          {
+            "file": "02-combat-director.md",
+            "line": 38
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 253
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 65
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 117
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 137
+          },
+          {
+            "file": "13-saves.md",
+            "line": 52
+          }
+        ],
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 63
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 94
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 243
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 13
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 68
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 77
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 67
+      }
+    },
+    "D-036": {
+      "id": "D-36",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 68
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 250
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 58
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 132
+          }
+        ],
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 83
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 118
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 217
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          }
+        ],
+        "rev 3": [
+          {
+            "file": "02-combat-director.md",
+            "line": 253
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 58
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 137
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 68
+      }
+    },
+    "D-037": {
+      "id": "D-37",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 69
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 250
+          }
+        ],
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 27
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 76
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 104
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 69
+      }
+    },
+    "D-042": {
+      "id": "D-42",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 70
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 71
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 163
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 70
+      }
+    },
+    "D-043": {
+      "id": "D-43",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 72
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 153
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 65
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 118
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 63
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 72
+      }
+    },
+    "D-041": {
+      "id": "D-41",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 73
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 153
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 159
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 80
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 73
+      }
+    },
+    "D-040": {
+      "id": "D-40",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 74
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 75
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 76
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 192
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 36
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 54
+          }
+        ],
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 78
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 250
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 254
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 74
+      }
+    },
+    "D-033": {
+      "id": "D-33",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 77
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          }
+        ],
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 85
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 3
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 33
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 35
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 60
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 243
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 250
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 62
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 84
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 120
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 41
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 77
+      }
+    },
+    "D-147": {
+      "id": "D-147",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 79
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 81
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 282
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 95
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 62
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 63
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 79
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 252
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 175
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 186
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 227
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 256
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 49
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 83
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 91
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 162
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 75
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 84
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 139
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 23
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 97
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 79
+      }
+    },
+    "D-039": {
+      "id": "D-39",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 79
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 169
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 175
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 91
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 162
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 79
+      }
+    },
+    "D-050": {
+      "id": "D-50",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 80
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 98
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 27
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 80
+      }
+    },
+    "D-100": {
+      "id": "D-100",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 119
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 120
+          },
+          {
+            "file": "11-camera.md",
+            "line": 21
+          },
+          {
+            "file": "11-camera.md",
+            "line": 38
+          },
+          {
+            "file": "11-camera.md",
+            "line": 90
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 119
+      }
+    },
+    "D-101": {
+      "id": "D-101",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 121
+          },
+          {
+            "file": "11-camera.md",
+            "line": 24
+          },
+          {
+            "file": "11-camera.md",
+            "line": 42
+          },
+          {
+            "file": "11-camera.md",
+            "line": 90
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 121
+      }
+    },
+    "D-011": {
+      "id": "D-11",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 139
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 32
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 45
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 9
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 19
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 65
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 109
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 113
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 64
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 50
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 139
+      }
+    },
+    "D-149": {
+      "id": "D-149",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 146
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 282
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 15
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 21
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 202
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 209
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 238
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 256
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 111
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 39
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 76
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 121
+          },
+          {
+            "file": "13-saves.md",
+            "line": 64
+          },
+          {
+            "file": "13-saves.md",
+            "line": 145
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 146
+      }
+    },
+    "D-130": {
+      "id": "D-130",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 152
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 153
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 279
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 103
+          },
+          {
+            "file": "01-spec-plan-and-decisions.md",
+            "line": 7
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 127
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 129
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 169
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 185
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 109
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 142
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 34
+          },
+          {
+            "file": "15-audio.md",
+            "line": 88
+          },
+          {
+            "file": "15-audio.md",
+            "line": 103
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 7
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 31
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 71
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 101
+          }
+        ],
+        "rev 3": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 153
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 188
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 280
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 48
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 62
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 128
+          }
+        ],
+        "base": [
+          {
+            "file": "15-audio.md",
+            "line": 32
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 33
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 152
+      }
+    },
+    "D-066": {
+      "id": "D-66",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 157
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 119
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 88
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 157
+      }
+    },
+    "D-068": {
+      "id": "D-68",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 160
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 273
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 285
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 25
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 29
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 45
+          },
+          {
+            "file": "13-saves.md",
+            "line": 72
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 160
+      }
+    },
+    "D-072": {
+      "id": "D-72",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 163
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 65
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 69
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 105
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 9
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 19
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 27
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 33
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 50
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 163
+      }
+    },
+    "D-091": {
+      "id": "D-91",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 174
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 175
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 275
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 175
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 184
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 38
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 52
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 141
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 21
+          }
+        ],
+        "base": [
+          {
+            "file": "12-cutscenes.md",
+            "line": 50
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 174
+      }
+    },
+    "D-092": {
+      "id": "D-92",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 176
+          }
+        ],
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 178
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 275
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 73
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 141
+          },
+          {
+            "file": "14-animation.md",
+            "line": 57
+          },
+          {
+            "file": "14-animation.md",
+            "line": 97
+          }
+        ],
+        "rev 3": [
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 77
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 126
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 143
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 176
+      }
+    },
+    "D-104": {
+      "id": "D-104",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 188
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 276
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 17
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 127
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 188
+      }
+    },
+    "D-108": {
+      "id": "D-108",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 189
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 190
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 276
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 68
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 127
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 29
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 189
+      }
+    },
+    "D-027": {
+      "id": "D-27",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 196
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 197
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 198
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 13
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 69
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 80
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 196
+      }
+    },
+    "D-026": {
+      "id": "D-26",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 199
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 200
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 86
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 9
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 41
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 199
+      }
+    },
+    "D-046": {
+      "id": "D-46",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 201
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 17
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 117
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 53
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 79
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 201
+      }
+    },
+    "D-047": {
+      "id": "D-47",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 202
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 17
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 115
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 117
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 165
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 41
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 51
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 40
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 202
+      }
+    },
+    "D-052": {
+      "id": "D-52",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 203
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 15
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 41
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 76
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 203
+      }
+    },
+    "D-056": {
+      "id": "D-56",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 204
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 272
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 121
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 159
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 41
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 51
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 76
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ],
+        "base": [
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 119
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 204
+      }
+    },
+    "D-124": {
+      "id": "D-124",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 217
+          },
+          {
+            "file": "00-feel-bible.md",
+            "line": 277
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 59
+          },
+          {
+            "file": "14-animation.md",
+            "line": 111
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 217
+      }
+    },
+    "D-061": {
+      "id": "D-61",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 272
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 252
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 159
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 272
+      }
+    },
+    "D-065": {
+      "id": "D-65",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 273
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 15
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 104
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 110
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 182
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 65
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 118
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 9
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 57
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          }
+        ],
+        "base": [
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 40
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 69
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 273
+      }
+    },
+    "D-118": {
+      "id": "D-118",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 277
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 11
+          },
+          {
+            "file": "14-animation.md",
+            "line": 15
+          },
+          {
+            "file": "14-animation.md",
+            "line": 111
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 277
+      }
+    },
+    "D-125": {
+      "id": "D-125",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 278
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 11
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 278
+      }
+    },
+    "D-131": {
+      "id": "D-131",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 278
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 278
+      }
+    },
+    "D-154": {
+      "id": "D-154",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 285
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 285
+      }
+    },
+    "D-155": {
+      "id": "D-155",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 285
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 285
+      }
+    },
+    "D-156": {
+      "id": "D-156",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 286
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 286
+      }
+    },
+    "D-157": {
+      "id": "D-157",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 286
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 286
+      }
+    },
+    "D-158": {
+      "id": "D-158",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 287
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 287
+      }
+    },
+    "D-159": {
+      "id": "D-159",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 287
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 287
+      }
+    },
+    "D-160": {
+      "id": "D-160",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 287
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 287
+      }
+    },
+    "D-161": {
+      "id": "D-161",
+      "revs": {
+        "base": [
+          {
+            "file": "00-feel-bible.md",
+            "line": 287
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-feel-bible.md",
+        "line": 287
+      }
+    },
+    "D-010": {
+      "id": "D-10",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 54
+          },
+          {
+            "file": "01-spec-plan-and-decisions.md",
+            "line": 7
+          },
+          {
+            "file": "13-saves.md",
+            "line": 7
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 54
+      }
+    },
+    "D-076": {
+      "id": "D-76",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 88
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 88
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 81
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 127
+          }
+        ],
+        "rev 2": [
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 30
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 86
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 47
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 93
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 81
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ],
+        "rev 3": [
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 88
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 121
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 138
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 88
+      }
+    },
+    "D-025": {
+      "id": "D-25",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 89
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 87
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 91
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 9
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 61
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 74
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 86
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 106
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 35
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 63
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 89
+      }
+    },
+    "D-151": {
+      "id": "D-151",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 99
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 183
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 106
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 162
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 25
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 27
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 121
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 99
+      }
+    },
+    "D-004": {
+      "id": "D-4",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 100
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 181
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 96
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 9
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 39
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 9
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 13
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 17
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 32
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 9
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 21
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 93
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 100
+      }
+    },
+    "D-081": {
+      "id": "D-81",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 100
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 41
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 13
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 30
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 85
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 19
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 44
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 66
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 100
+      }
+    },
+    "D-002": {
+      "id": "D-2",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 101
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 198
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 31
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 101
+      }
+    },
+    "D-007": {
+      "id": "D-7",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 101
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 212
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 33
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 46
+          },
+          {
+            "file": "13-saves.md",
+            "line": 60
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 13
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 101
+      }
+    },
+    "D-006": {
+      "id": "D-6",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 102
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 91
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 35
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 11
+          },
+          {
+            "file": "13-saves.md",
+            "line": 13
+          },
+          {
+            "file": "13-saves.md",
+            "line": 21
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 102
+      }
+    },
+    "D-021": {
+      "id": "D-21",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 104
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 32
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 85
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 190
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 167
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 204
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 209
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 122
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 126
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 132
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 129
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 155
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 19
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 41
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 59
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 61
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 9
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 36
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 97
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 109
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 129
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 142
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 70
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 100
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 49
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 9
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 104
+      }
+    },
+    "D-095": {
+      "id": "D-95",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 104
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 95
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 13
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 100
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 115
+          },
+          {
+            "file": "13-saves.md",
+            "line": 115
+          },
+          {
+            "file": "13-saves.md",
+            "line": 132
+          },
+          {
+            "file": "14-animation.md",
+            "line": 85
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 58
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 37
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 55
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 79
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 89
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 104
+      }
+    },
+    "D-097": {
+      "id": "D-97",
+      "revs": {
+        "base": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 105
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 11
+          },
+          {
+            "file": "11-camera.md",
+            "line": 52
+          },
+          {
+            "file": "11-camera.md",
+            "line": 90
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 50
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 116
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 52
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 13
+          },
+          {
+            "file": "14-animation.md",
+            "line": 89
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 13
+          },
+          {
+            "file": "15-audio.md",
+            "line": 80
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 105
+      }
+    },
+    "D-003": {
+      "id": "D-3",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "00-research-and-references.md",
+            "line": 177
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 179
+          },
+          {
+            "file": "00-research-and-references.md",
+            "line": 181
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 62
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 252
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 41
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 162
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 33
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 188
+          }
+        ],
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 162
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 39
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 13
+          },
+          {
+            "file": "11-camera.md",
+            "line": 28
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 19
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "00-research-and-references.md",
+        "line": 177
+      }
+    },
+    "D-001": {
+      "id": "D-1",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 3
+          },
+          {
+            "file": "01-spec-plan-and-decisions.md",
+            "line": 7
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 3
+      }
+    },
+    "D-022": {
+      "id": "D-22",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 32
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 9
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 45
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 111
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 113
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 7
+          },
+          {
+            "file": "15-audio.md",
+            "line": 76
+          },
+          {
+            "file": "15-audio.md",
+            "line": 96
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 32
+      }
+    },
+    "D-024": {
+      "id": "D-24",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 63
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 73
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 79
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 252
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 186
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 54
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 91
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 162
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 62
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 63
+      }
+    },
+    "D-017": {
+      "id": "D-17",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 83
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 35
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 66
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 83
+      }
+    },
+    "D-029": {
+      "id": "D-29",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 85
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 190
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 209
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 122
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 126
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 132
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 15
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 123
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 155
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 97
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 13
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 49
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 9
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 33
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 85
+      }
+    },
+    "D-143": {
+      "id": "D-143",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 142
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 250
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 81
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 145
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 123
+          },
+          {
+            "file": "13-saves.md",
+            "line": 37
+          },
+          {
+            "file": "13-saves.md",
+            "line": 143
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 142
+      }
+    },
+    "D-133": {
+      "id": "D-133",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 142
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 35
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 100
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 142
+      }
+    },
+    "D-144": {
+      "id": "D-144",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 183
+          },
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 250
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 47
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 183
+      }
+    },
+    "D-078": {
+      "id": "D-78",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 186
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 18
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 49
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          }
+        ],
+        "rev 2": [
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 9
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 31
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 35
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 60
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 90
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 47
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 93
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 81
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 186
+      }
+    },
+    "D-089": {
+      "id": "D-89",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 186
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 32
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 46
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 121
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 186
+      }
+    },
+    "D-090": {
+      "id": "D-90",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 187
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 256
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 175
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 184
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 119
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 85
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 94
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 7
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 13
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 36
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 38
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 69
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 141
+          }
+        ],
+        "base": [
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 50
+          }
+        ],
+        "rev 3": [
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 40
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 187
+      }
+    },
+    "D-094": {
+      "id": "D-94",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 187
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 85
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 94
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 79
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 81
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 187
+      }
+    },
+    "D-114": {
+      "id": "D-114",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 188
+          },
+          {
+            "file": "13-saves.md",
+            "line": 46
+          },
+          {
+            "file": "13-saves.md",
+            "line": 58
+          },
+          {
+            "file": "13-saves.md",
+            "line": 115
+          },
+          {
+            "file": "13-saves.md",
+            "line": 142
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 26
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 17
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 55
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 76
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 90
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 188
+      }
+    },
+    "D-005": {
+      "id": "D-5",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 215
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 215
+      }
+    },
+    "D-064": {
+      "id": "D-64",
+      "revs": {
+        "base": [
+          {
+            "file": "01-architecture-and-game-loop.md",
+            "line": 249
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 60
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 88
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ],
+        "rev 3": [
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 62
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 94
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 186
+          },
+          {
+            "file": "13-saves.md",
+            "line": 144
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-architecture-and-game-loop.md",
+        "line": 249
+      }
+    },
+    "D-146": {
+      "id": "D-146",
+      "revs": {
+        "base": [
+          {
+            "file": "01-spec-plan-and-decisions.md",
+            "line": 7
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 17
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "01-spec-plan-and-decisions.md",
+        "line": 7
+      }
+    },
+    "D-045": {
+      "id": "D-45",
+      "revs": {
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 3
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 15
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "02-combat-director.md",
+        "line": 3
+      }
+    },
+    "D-075": {
+      "id": "D-75",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "02-combat-director.md",
+            "line": 38
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 99
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 120
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 217
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 253
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 9
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 56
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 69
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 29
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 93
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 34
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 46
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 121
+          },
+          {
+            "file": "13-saves.md",
+            "line": 52
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "02-combat-director.md",
+        "line": 38
+      }
+    },
+    "D-035": {
+      "id": "D-35",
+      "revs": {
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 92
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "02-combat-director.md",
+        "line": 92
+      }
+    },
+    "D-044": {
+      "id": "D-44",
+      "revs": {
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 153
+          },
+          {
+            "file": "02-combat-director.md",
+            "line": 155
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 23
+          }
+        ],
+        "rev 2": [
+          {
+            "file": "02-combat-director.md",
+            "line": 250
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "02-combat-director.md",
+        "line": 153
+      }
+    },
+    "D-059": {
+      "id": "D-59",
+      "revs": {
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 186
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 9
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 39
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 57
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 91
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 94
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 13
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 65
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 118
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "02-combat-director.md",
+        "line": 186
+      }
+    },
+    "D-032": {
+      "id": "D-32",
+      "revs": {
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 200
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 33
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 96
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "02-combat-director.md",
+        "line": 200
+      }
+    },
+    "D-086": {
+      "id": "D-86",
+      "revs": {
+        "base": [
+          {
+            "file": "02-combat-director.md",
+            "line": 217
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 82
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 120
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "02-combat-director.md",
+        "line": 217
+      }
+    },
+    "D-049": {
+      "id": "D-49",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 40
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 62
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 145
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 162
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          }
+        ],
+        "base": [
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 35
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 45
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "03-progression-and-trees.md",
+        "line": 3
+      }
+    },
+    "D-053": {
+      "id": "D-53",
+      "revs": {
+        "base": [
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 40
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 70
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 145
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 162
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 78
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 90
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 18
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 50
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 54
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 111
+          },
+          {
+            "file": "13-saves.md",
+            "line": 143
+          },
+          {
+            "file": "13-saves.md",
+            "line": 144
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "03-progression-and-trees.md",
+        "line": 3
+      }
+    },
+    "D-055": {
+      "id": "D-55",
+      "revs": {
+        "base": [
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 3
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 43
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 78
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 96
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 145
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 162
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 7
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 25
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 37
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 81
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "03-progression-and-trees.md",
+        "line": 3
+      }
+    },
+    "D-051": {
+      "id": "D-51",
+      "revs": {
+        "base": [
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 9
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 111
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 41
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "03-progression-and-trees.md",
+        "line": 9
+      }
+    },
+    "D-054": {
+      "id": "D-54",
+      "revs": {
+        "base": [
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 33
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 40
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 62
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 72
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 74
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 86
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 96
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 145
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 155
+          },
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 162
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 16
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 115
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 88
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 97
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 49
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 92
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 53
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 93
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 127
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 111
+          },
+          {
+            "file": "13-saves.md",
+            "line": 122
+          },
+          {
+            "file": "13-saves.md",
+            "line": 144
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "03-progression-and-trees.md",
+        "line": 33
+      }
+    },
+    "D-048": {
+      "id": "D-48",
+      "revs": {
+        "base": [
+          {
+            "file": "03-progression-and-trees.md",
+            "line": 35
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 123
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "03-progression-and-trees.md",
+        "line": 35
+      }
+    },
+    "D-060": {
+      "id": "D-60",
+      "revs": {
+        "base": [
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 11
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 17
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 113
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 117
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "04-party-and-companion-ai.md",
+        "line": 3
+      }
+    },
+    "D-058": {
+      "id": "D-58",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 3
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 32
+          },
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 159
+          }
+        ],
+        "base": [
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 30
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "04-party-and-companion-ai.md",
+        "line": 3
+      }
+    },
+    "D-070": {
+      "id": "D-70",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 15
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 53
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 92
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 56
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 54
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 96
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 29
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 67
+          }
+        ],
+        "base": [
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 49
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "04-party-and-companion-ai.md",
+        "line": 15
+      }
+    },
+    "D-057": {
+      "id": "D-57",
+      "revs": {
+        "base": [
+          {
+            "file": "04-party-and-companion-ai.md",
+            "line": 22
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 29
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "04-party-and-companion-ai.md",
+        "line": 22
+      }
+    },
+    "D-030": {
+      "id": "D-30",
+      "revs": {
+        "base": [
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 7
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 9
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 60
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 88
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "05-dialogue-and-choicememory.md",
+        "line": 3
+      }
+    },
+    "D-062": {
+      "id": "D-62",
+      "revs": {
+        "base": [
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 17
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 151
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 21
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "05-dialogue-and-choicememory.md",
+        "line": 3
+      }
+    },
+    "D-067": {
+      "id": "D-67",
+      "revs": {
+        "base": [
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 3
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 11
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 175
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 76
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 104
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 85
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 13
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 15
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 66
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 43
+          },
+          {
+            "file": "13-saves.md",
+            "line": 68
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "05-dialogue-and-choicememory.md",
+        "line": 3
+      }
+    },
+    "D-063": {
+      "id": "D-63",
+      "revs": {
+        "base": [
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 37
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 26
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 105
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 61
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 23
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 97
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 62
+          },
+          {
+            "file": "13-saves.md",
+            "line": 64
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 58
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 63
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "05-dialogue-and-choicememory.md",
+        "line": 37
+      }
+    },
+    "D-145": {
+      "id": "D-145",
+      "revs": {
+        "base": [
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 102
+          },
+          {
+            "file": "05-dialogue-and-choicememory.md",
+            "line": 186
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "05-dialogue-and-choicememory.md",
+        "line": 102
+      }
+    },
+    "D-073": {
+      "id": "D-73",
+      "revs": {
+        "base": [
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 3
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 20
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "07-items-and-equipment.md",
+        "line": 3
+      }
+    },
+    "D-123": {
+      "id": "D-123",
+      "revs": {
+        "rev 2": [
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 41
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 48
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 115
+          },
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 138
+          },
+          {
+            "file": "14-animation.md",
+            "line": 53
+          },
+          {
+            "file": "14-animation.md",
+            "line": 112
+          }
+        ],
+        "base": [
+          {
+            "file": "14-animation.md",
+            "line": 51
+          },
+          {
+            "file": "14-animation.md",
+            "line": 111
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "07-items-and-equipment.md",
+        "line": 41
+      }
+    },
+    "D-077": {
+      "id": "D-77",
+      "revs": {
+        "base": [
+          {
+            "file": "07-items-and-equipment.md",
+            "line": 71
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 77
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "07-items-and-equipment.md",
+        "line": 71
+      }
+    },
+    "D-079": {
+      "id": "D-79",
+      "revs": {
+        "base": [
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 15
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "08-world-and-encounters.md",
+        "line": 3
+      }
+    },
+    "D-087": {
+      "id": "D-87",
+      "revs": {
+        "base": [
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 3
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 86
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "08-world-and-encounters.md",
+        "line": 3
+      }
+    },
+    "D-080": {
+      "id": "D-80",
+      "revs": {
+        "base": [
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 35
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "08-world-and-encounters.md",
+        "line": 35
+      }
+    },
+    "D-082": {
+      "id": "D-82",
+      "revs": {
+        "base": [
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 47
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 54
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "08-world-and-encounters.md",
+        "line": 47
+      }
+    },
+    "D-083": {
+      "id": "D-83",
+      "revs": {
+        "base": [
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 51
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "08-world-and-encounters.md",
+        "line": 51
+      }
+    },
+    "D-084": {
+      "id": "D-84",
+      "revs": {
+        "base": [
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 55
+          },
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 84
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "08-world-and-encounters.md",
+        "line": 55
+      }
+    },
+    "D-085": {
+      "id": "D-85",
+      "revs": {
+        "base": [
+          {
+            "file": "08-world-and-encounters.md",
+            "line": 74
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "08-world-and-encounters.md",
+        "line": 74
+      }
+    },
+    "D-013": {
+      "id": "D-13",
+      "revs": {
+        "base": [
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 65
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "09-hud-and-menus.md",
+        "line": 3
+      }
+    },
+    "D-162": {
+      "id": "D-162",
+      "revs": {
+        "base": [
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "09-hud-and-menus.md",
+        "line": 3
+      }
+    },
+    "D-069": {
+      "id": "D-69",
+      "revs": {
+        "base": [
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 11
+          },
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 43
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "09-hud-and-menus.md",
+        "line": 11
+      }
+    },
+    "D-071": {
+      "id": "D-71",
+      "revs": {
+        "base": [
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 35
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "09-hud-and-menus.md",
+        "line": 35
+      }
+    },
+    "D-012": {
+      "id": "D-12",
+      "revs": {
+        "base": [
+          {
+            "file": "09-hud-and-menus.md",
+            "line": 65
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "09-hud-and-menus.md",
+        "line": 65
+      }
+    },
+    "D-096": {
+      "id": "D-96",
+      "revs": {
+        "base": [
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 3
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 107
+          },
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 60
+          },
+          {
+            "file": "11-camera.md",
+            "line": 79
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 58
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 45
+          },
+          {
+            "file": "13-saves.md",
+            "line": 72
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 65
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 26
+          },
+          {
+            "file": "15-audio.md",
+            "line": 58
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "10-interaction-and-accessibility.md",
+        "line": 3
+      }
+    },
+    "D-088": {
+      "id": "D-88",
+      "revs": {
+        "base": [
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 15
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 19
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 66
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "10-interaction-and-accessibility.md",
+        "line": 15
+      }
+    },
+    "D-093": {
+      "id": "D-93",
+      "revs": {
+        "base": [
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 56
+          },
+          {
+            "file": "10-interaction-and-accessibility.md",
+            "line": 71
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "10-interaction-and-accessibility.md",
+        "line": 56
+      }
+    },
+    "D-103": {
+      "id": "D-103",
+      "revs": {
+        "base": [
+          {
+            "file": "11-camera.md",
+            "line": 3
+          },
+          {
+            "file": "11-camera.md",
+            "line": 36
+          },
+          {
+            "file": "11-camera.md",
+            "line": 58
+          },
+          {
+            "file": "11-camera.md",
+            "line": 90
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 58
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "11-camera.md",
+        "line": 3
+      }
+    },
+    "D-098": {
+      "id": "D-98",
+      "revs": {
+        "base": [
+          {
+            "file": "11-camera.md",
+            "line": 15
+          },
+          {
+            "file": "11-camera.md",
+            "line": 90
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "11-camera.md",
+        "line": 15
+      }
+    },
+    "D-099": {
+      "id": "D-99",
+      "revs": {
+        "base": [
+          {
+            "file": "11-camera.md",
+            "line": 25
+          },
+          {
+            "file": "11-camera.md",
+            "line": 30
+          },
+          {
+            "file": "11-camera.md",
+            "line": 90
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "11-camera.md",
+        "line": 25
+      }
+    },
+    "D-102": {
+      "id": "D-102",
+      "revs": {
+        "base": [
+          {
+            "file": "11-camera.md",
+            "line": 46
+          },
+          {
+            "file": "11-camera.md",
+            "line": 90
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "11-camera.md",
+        "line": 46
+      }
+    },
+    "D-110": {
+      "id": "D-110",
+      "revs": {
+        "base": [
+          {
+            "file": "12-cutscenes.md",
+            "line": 3
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 127
+          },
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "12-cutscenes.md",
+        "line": 3
+      }
+    },
+    "D-105": {
+      "id": "D-105",
+      "revs": {
+        "base": [
+          {
+            "file": "12-cutscenes.md",
+            "line": 11
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 42
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 127
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "12-cutscenes.md",
+        "line": 11
+      }
+    },
+    "D-106": {
+      "id": "D-106",
+      "revs": {
+        "base": [
+          {
+            "file": "12-cutscenes.md",
+            "line": 46
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 127
+          },
+          {
+            "file": "13-saves.md",
+            "line": 68
+          },
+          {
+            "file": "14-animation.md",
+            "line": 81
+          },
+          {
+            "file": "15-audio.md",
+            "line": 30
+          },
+          {
+            "file": "15-audio.md",
+            "line": 54
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "12-cutscenes.md",
+        "line": 46
+      }
+    },
+    "D-107": {
+      "id": "D-107",
+      "revs": {
+        "base": [
+          {
+            "file": "12-cutscenes.md",
+            "line": 52
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 54
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 127
+          },
+          {
+            "file": "14-animation.md",
+            "line": 45
+          },
+          {
+            "file": "14-animation.md",
+            "line": 81
+          },
+          {
+            "file": "14-animation.md",
+            "line": 94
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "12-cutscenes.md",
+        "line": 52
+      }
+    },
+    "D-109": {
+      "id": "D-109",
+      "revs": {
+        "base": [
+          {
+            "file": "12-cutscenes.md",
+            "line": 64
+          },
+          {
+            "file": "12-cutscenes.md",
+            "line": 127
+          },
+          {
+            "file": "15-audio.md",
+            "line": 54
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "12-cutscenes.md",
+        "line": 64
+      }
+    },
+    "D-008": {
+      "id": "D-8",
+      "revs": {
+        "base": [
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 56
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "13-saves.md",
+        "line": 3
+      }
+    },
+    "D-111": {
+      "id": "D-111",
+      "revs": {
+        "base": [
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 15
+          },
+          {
+            "file": "13-saves.md",
+            "line": 31
+          },
+          {
+            "file": "13-saves.md",
+            "line": 50
+          },
+          {
+            "file": "13-saves.md",
+            "line": 142
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "13-saves.md",
+        "line": 3
+      }
+    },
+    "D-117": {
+      "id": "D-117",
+      "revs": {
+        "base": [
+          {
+            "file": "13-saves.md",
+            "line": 3
+          },
+          {
+            "file": "13-saves.md",
+            "line": 74
+          },
+          {
+            "file": "13-saves.md",
+            "line": 142
+          },
+          {
+            "file": "14-animation.md",
+            "line": 3
+          },
+          {
+            "file": "15-audio.md",
+            "line": 3
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "13-saves.md",
+        "line": 3
+      }
+    },
+    "D-112": {
+      "id": "D-112",
+      "revs": {
+        "base": [
+          {
+            "file": "13-saves.md",
+            "line": 15
+          },
+          {
+            "file": "13-saves.md",
+            "line": 66
+          },
+          {
+            "file": "13-saves.md",
+            "line": 142
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "13-saves.md",
+        "line": 15
+      }
+    },
+    "D-113": {
+      "id": "D-113",
+      "revs": {
+        "base": [
+          {
+            "file": "13-saves.md",
+            "line": 54
+          },
+          {
+            "file": "13-saves.md",
+            "line": 142
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 67
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 87
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "13-saves.md",
+        "line": 54
+      }
+    },
+    "D-115": {
+      "id": "D-115",
+      "revs": {
+        "base": [
+          {
+            "file": "13-saves.md",
+            "line": 62
+          },
+          {
+            "file": "13-saves.md",
+            "line": 142
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "13-saves.md",
+        "line": 62
+      }
+    },
+    "D-116": {
+      "id": "D-116",
+      "revs": {
+        "base": [
+          {
+            "file": "13-saves.md",
+            "line": 70
+          },
+          {
+            "file": "13-saves.md",
+            "line": 142
+          },
+          {
+            "file": "15-audio.md",
+            "line": 13
+          },
+          {
+            "file": "15-audio.md",
+            "line": 76
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "13-saves.md",
+        "line": 70
+      }
+    },
+    "D-119": {
+      "id": "D-119",
+      "revs": {
+        "base": [
+          {
+            "file": "14-animation.md",
+            "line": 35
+          },
+          {
+            "file": "14-animation.md",
+            "line": 111
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "14-animation.md",
+        "line": 35
+      }
+    },
+    "D-120": {
+      "id": "D-120",
+      "revs": {
+        "base": [
+          {
+            "file": "14-animation.md",
+            "line": 39
+          },
+          {
+            "file": "14-animation.md",
+            "line": 111
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "14-animation.md",
+        "line": 39
+      }
+    },
+    "D-121": {
+      "id": "D-121",
+      "revs": {
+        "base": [
+          {
+            "file": "14-animation.md",
+            "line": 43
+          },
+          {
+            "file": "14-animation.md",
+            "line": 111
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "14-animation.md",
+        "line": 43
+      }
+    },
+    "D-122": {
+      "id": "D-122",
+      "revs": {
+        "base": [
+          {
+            "file": "14-animation.md",
+            "line": 47
+          },
+          {
+            "file": "14-animation.md",
+            "line": 111
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "14-animation.md",
+        "line": 47
+      }
+    },
+    "D-126": {
+      "id": "D-126",
+      "revs": {
+        "base": [
+          {
+            "file": "15-audio.md",
+            "line": 15
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "15-audio.md",
+        "line": 15
+      }
+    },
+    "D-127": {
+      "id": "D-127",
+      "revs": {
+        "base": [
+          {
+            "file": "15-audio.md",
+            "line": 28
+          },
+          {
+            "file": "15-audio.md",
+            "line": 40
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "15-audio.md",
+        "line": 28
+      }
+    },
+    "D-129": {
+      "id": "D-129",
+      "revs": {
+        "base": [
+          {
+            "file": "15-audio.md",
+            "line": 30
+          },
+          {
+            "file": "15-audio.md",
+            "line": 44
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "15-audio.md",
+        "line": 30
+      }
+    },
+    "D-128": {
+      "id": "D-128",
+      "revs": {
+        "base": [
+          {
+            "file": "15-audio.md",
+            "line": 36
+          },
+          {
+            "file": "15-audio.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "15-audio.md",
+        "line": 36
+      }
+    },
+    "D-132": {
+      "id": "D-132",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 11
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 100
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 3
+      }
+    },
+    "D-141": {
+      "id": "D-141",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 3
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 7
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 57
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 101
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 3
+      }
+    },
+    "D-139": {
+      "id": "D-139",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 7
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 51
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 101
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 7
+      }
+    },
+    "D-134": {
+      "id": "D-134",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 15
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 59
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 100
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 15
+      }
+    },
+    "D-135": {
+      "id": "D-135",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 39
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 100
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 39
+      }
+    },
+    "D-136": {
+      "id": "D-136",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 43
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 100
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 43
+      }
+    },
+    "D-137": {
+      "id": "D-137",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 47
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 100
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 47
+      }
+    },
+    "D-140": {
+      "id": "D-140",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 51
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 53
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 101
+          }
+        ],
+        "rev 2": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 55
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 71
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 89
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 102
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 51
+      }
+    },
+    "D-138": {
+      "id": "D-138",
+      "revs": {
+        "base": [
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 65
+          },
+          {
+            "file": "16-content-and-pipeline.md",
+            "line": 100
+          }
+        ]
+      },
+      "first_seen": {
+        "file": "16-content-and-pipeline.md",
+        "line": 65
+      }
+    }
+  },
+  "numbered_decisions": {}
+}

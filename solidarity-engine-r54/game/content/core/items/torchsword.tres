@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=4 format=3]
+
+; torchsword — the canon WeaponData example (Ch.2 §4.3, Ch.3 §5, Ch.7 §3).
+; R21 re-derivation: the r20 export shipped this file 0 bytes. Pairs verbatim
+; from the design notes: attacks PHYSICAL or NATURAL vs defense PHYSICAL or
+; SPATIAL. Flavor lives in TLK (D-63): "An old Family-issued torchsword,
+; useful for cutting into bulkheads. And fascists."
+
+[ext_resource type="Script" path="res://src/data/weapon_data.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/damage_profile.gd" id="2"]
+
+[sub_resource type="Resource" id="dmg"]
+script = ExtResource("2")
+base = 6
+type = &"energy"
+
+[resource]
+script = ExtResource("1")
+id = &"item.torchsword"
+name_key = &"item.torchsword"
+tags = [&"melee"]
+attack_stats = [&"PHYSICAL", &"NATURAL"]
+defense_stats = [&"PHYSICAL", &"SPATIAL"]
+damage = SubResource("dmg")
+accuracy = 0

@@ -1,0 +1,202 @@
+{
+  "$comment": "spire.bunk_room \u2014 the Phase 1 golden replay fixture (THE-SPIRE.md): the Captain alone vs one boarder raider; the player's basic strike scripted every tick (the leader has no stance, D-57 \u2014 the intent stream is the player). Determinism: same seed -> byte-identical log.",
+  "schema_version": 1,
+  "run_seed": 20261123,
+  "actors": [
+    {
+      "id": "actor.player",
+      "kind": "party",
+      "leader": true,
+      "stats": {
+        "PHYSICAL": 10,
+        "SPATIAL": 10,
+        "INTRAPERSONAL": 10,
+        "INTERPERSONAL": 10,
+        "LOGICAL": 10,
+        "NATURAL": 10,
+        "MUSICAL": 10,
+        "LINGUISTIC": 10
+      },
+      "level": 1,
+      "weapon": "item.torchsword",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "cre.boarder_raider.1",
+      "kind": "creature",
+      "creature": "cre.boarder_raider",
+      "position": [
+        0,
+        0,
+        3
+      ]
+    }
+  ],
+  "intents": {
+    "1": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "2": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "3": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "4": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "5": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "6": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "7": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "8": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "9": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "10": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "11": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "12": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "13": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "14": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "15": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "16": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "17": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "18": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "19": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ],
+    "20": [
+      {
+        "actor": "actor.player",
+        "ability": "ability.basic_strike",
+        "target": "cre.boarder_raider.1",
+        "source": "player"
+      }
+    ]
+  },
+  "tick_cap": 20
+}

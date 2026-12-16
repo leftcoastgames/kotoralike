@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=6 format=3]
+
+; ability.sparking_iron — the starts_armed demo (Ch.1 §10, Ch.3 §5): armed
+; from combat start and re-armed on every ROUND_START (R21 C-8 resolution:
+; the trigger pair is the data and wins; the historical "one-free-use"
+; description was stale prose). A roundly-recharging free weaponskill
+; outside the battery economy; granted via a D-54 starting grant (tier 0
+; carries no tree-shape requirement, D-49 rev 2; the attack floor is the
+; universal basic attack, D-53, so nothing needs this in every tree).
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/damage_profile.gd" id="2"]
+[ext_resource type="Script" path="res://src/data/arming_trigger.gd" id="3"]
+
+[sub_resource type="Resource" id="dmg"]
+script = ExtResource("2")
+base = 5
+type = &"energy"
+
+[sub_resource type="Resource" id="trg_round"]
+script = ExtResource("3")
+event = 7
+threshold = 0
+
+[resource]
+script = ExtResource("1")
+id = &"ability.sparking_iron"
+name_key = &"ability.sparking_iron"
+type = 2
+tags = [&"melee"]
+is_weapon_attack = true
+attack_stats = []
+defense_stats = []
+mods = 0
+damage = SubResource("dmg")
+effects = []
+arming_triggers = [SubResource("trg_round")]
+starts_armed = true
+telegraphed = false
+recommended_for = []

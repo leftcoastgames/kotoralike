@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="TreeData" load_steps=2 format=3]
+
+; tree.scientist — v1 tree (D-55): ~20 nodes over tiers 0-5, crossover bands
+; at tiers 2+3 (round(H/3), round(2H/3) of H=5), >=1 crossover per band.
+; Node ids and themes are the working placeholders; gates per D-48 row rules.
+
+[ext_resource type="Script" path="res://src/data/tree_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"tree.scientist"
+name_key = &"tree.scientist"
+theme_stats = [&"LOGICAL", &"NATURAL"]
+nodes = [
+	{ "id": "scientist.t0.a", "ability": "ability.scientist_t0_a", "tier": 0 },
+	{ "id": "scientist.t0.b", "ability": "ability.scientist_t0_b", "tier": 0 },
+	{ "id": "scientist.t0.c", "ability": "ability.scientist_t0_c", "tier": 0 },
+	{ "id": "scientist.t1.a", "ability": "ability.scientist_t1_a", "tier": 1, "gates": {"in_tree_tier_ge": 0, "count": 1} },
+	{ "id": "scientist.t1.b", "ability": "ability.scientist_t1_b", "tier": 1, "gates": {"in_tree_tier_ge": 0, "count": 1} },
+	{ "id": "scientist.t1.c", "ability": "ability.scientist_t1_c", "tier": 1, "gates": {"in_tree_tier_ge": 0, "count": 1} },
+	{ "id": "scientist.t1.d", "ability": "ability.scientist_t1_d", "tier": 1, "gates": {"in_tree_tier_ge": 0, "count": 1} },
+	{ "id": "scientist.t2.a", "ability": "ability.scientist_t2_a", "tier": 2, "gates": {"in_tree_tier_ge": 1, "count": 2} },
+	{ "id": "scientist.t2.b", "ability": "ability.scientist_t2_b", "tier": 2, "gates": {"in_tree_tier_ge": 1, "count": 2} },
+	{ "id": "scientist.t2.x_engineer", "ability": "ability.scientist_t2_x_engineer", "tier": 2, "gates": {"level": 6}, "crossover": true },
+	{ "id": "scientist.t3.a", "ability": "ability.scientist_t3_a", "tier": 3, "gates": {"in_tree_tier_ge": 2, "count": 2} },
+	{ "id": "scientist.t3.b", "ability": "ability.scientist_t3_b", "tier": 3, "gates": {"in_tree_tier_ge": 2, "count": 2} },
+	{ "id": "scientist.t3.c", "ability": "ability.scientist_t3_c", "tier": 3, "gates": {"in_tree_tier_ge": 2, "count": 2} },
+	{ "id": "scientist.t3.x_soldier", "ability": "ability.scientist_t3_x_soldier", "tier": 3, "gates": {"any_tree_tier_ge": 1, "count": 2}, "crossover": true },
+	{ "id": "scientist.t4.a", "ability": "ability.scientist_t4_a", "tier": 4, "gates": {"in_tree_tier_ge": 3, "count": 2} },
+	{ "id": "scientist.t4.b", "ability": "ability.scientist_t4_b", "tier": 4, "gates": {"in_tree_tier_ge": 3, "count": 2} },
+	{ "id": "scientist.t4.c", "ability": "ability.scientist_t4_c", "tier": 4, "gates": {"in_tree_tier_ge": 3, "count": 2} },
+	{ "id": "scientist.t5.a", "ability": "ability.scientist_t5_a", "tier": 5, "gates": {"in_tree_tier_ge": 4, "count": 2} },
+	{ "id": "scientist.t5.b", "ability": "ability.scientist_t5_b", "tier": 5, "gates": {"in_tree_tier_ge": 4, "count": 2} },
+	{ "id": "scientist.t5.c", "ability": "ability.scientist_t5_c", "tier": 5, "gates": {"in_tree_tier_ge": 4, "count": 2} },
+]

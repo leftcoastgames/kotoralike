@@ -1,0 +1,59 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=10 format=3]
+
+; bulkhead_cut — a Torchsword weaponskill demonstrating Chapter 3's schema:
+;   * inherits the weapon's choose-best pairs (is_weapon_attack, no explicit pairs)
+;   * two-trigger OR (D-25): arms on SELF_MOS_GE 4 ("a cut deep enough to
+;     matter teaches you something") OR ALLY_DOWNED (desperation teaches too)
+;   * carries the on-kill cleave as DATA: grant_action one basic attack,
+;     THIS_ROUND, triggered on SELF_KILL (D-38 rev 2 / D-50 — the engine
+;     itself grants nothing on kills; this is how a "kill bonus" is BUILT)
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/damage_profile.gd" id="2"]
+[ext_resource type="Script" path="res://src/data/arming_trigger.gd" id="3"]
+[ext_resource type="Script" path="res://src/data/effect_data.gd" id="4"]
+
+[sub_resource type="Resource" id="dmg"]
+script = ExtResource("2")
+base = 10
+type = &"energy"
+
+[sub_resource type="Resource" id="trg_mos4"]
+script = ExtResource("3")
+event = 2
+threshold = 4
+
+[sub_resource type="Resource" id="trg_ally_downed"]
+script = ExtResource("3")
+event = 5
+threshold = 0
+
+[sub_resource type="Resource" id="trg_kill"]
+script = ExtResource("3")
+event = 3
+threshold = 0
+
+[sub_resource type="Resource" id="fx_cleave"]
+script = ExtResource("4")
+kind = 0
+count = 1
+action = &"BASIC"
+window = 0
+trigger = SubResource("trg_kill")
+
+[resource]
+script = ExtResource("1")
+id = &"ability.bulkhead_cut"
+name_key = &"ability.bulkhead_cut"
+type = 2
+tags = [&"melee"]
+is_weapon_attack = true
+attack_stats = []
+defense_stats = []
+mods = 0
+damage = SubResource("dmg")
+effects = [SubResource("fx_cleave")]
+arming_triggers = [SubResource("trg_mos4"), SubResource("trg_ally_downed")]
+starts_armed = false
+telegraphed = false
+recommended_for = [&"captain"]

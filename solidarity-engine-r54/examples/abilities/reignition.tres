@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=6 format=3]
+
+; reignition — the plasma-torch re-ignition weaponskill (Ch.1 §5.2, AC-1.8 chain
+; example). DISARMED until you MISS; using it spends the armed state (D-25).
+; Single-trigger case; see bulkhead_cut.tres for the two-trigger OR and
+; sparking_iron.tres for starts_armed.
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/damage_profile.gd" id="2"]
+[ext_resource type="Script" path="res://src/data/arming_trigger.gd" id="3"]
+
+[sub_resource type="Resource" id="dmg"]
+script = ExtResource("2")
+base = 8
+type = &"energy"
+
+[sub_resource type="Resource" id="trg_miss"]
+script = ExtResource("3")
+event = 0
+threshold = 0
+
+[resource]
+script = ExtResource("1")
+id = &"ability.reignition"
+name_key = &"ability.reignition"
+type = 2
+tags = [&"melee"]
+is_weapon_attack = true
+attack_stats = []
+defense_stats = []
+mods = 1
+damage = SubResource("dmg")
+effects = []
+arming_triggers = [SubResource("trg_miss")]
+starts_armed = false
+telegraphed = false
+recommended_for = []

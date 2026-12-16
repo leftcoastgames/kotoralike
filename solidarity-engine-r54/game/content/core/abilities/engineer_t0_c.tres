@@ -1,0 +1,36 @@
+; ability.engineer_t0_c — Coolant Vent (D-55 engineer tree, tier node). [P] PLACEHOLDER CONTENT
+; (r40 content pass): name + tuning are working values; the Chapter-16
+; final pass replaces them. Ids are pinned (trees/saves/tests).
+
+[gd_resource type="Resource" script_class="AbilityData" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/damage_profile.gd" id="2"]
+[ext_resource type="Script" path="res://src/data/effect_data.gd" id="3"]
+
+[sub_resource type="Resource" id="dmg"]
+script = ExtResource("2")
+base = 6
+type = &"energy"
+
+[sub_resource type="Resource" id="eff_thr0"]
+script = ExtResource("3")
+kind = 1
+threat_amount = 4.0
+
+[resource]
+script = ExtResource("1")
+id = &"ability.engineer_t0_c"
+name_key = &"ability.engineer_t0_c"
+type = 1
+tags = [&"tech"]
+is_weapon_attack = false
+attack_stats = []
+defense_stats = []
+mods = 0
+damage = SubResource("dmg")
+effects = [SubResource("eff_thr0")]
+arming_triggers = []
+starts_armed = false
+telegraphed = false
+recommended_for = []
