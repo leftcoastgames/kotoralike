@@ -1,0 +1,133 @@
+{
+    "format_version": 1,
+    "encryption": null,
+    "payload_sha256": null,
+    "meta": {
+        "save_id": "a91f0000-r21-rederived",
+        "created_at": "2026-11-23T00:00:00Z",
+        "playtime_s": 731,
+        "kind": "AUTO",
+        "trigger": "CHAR_GEN_DONE",
+        "area_key": "area.first_planet_docks",
+        "leader_name": "—player-set—",
+        "leader_level": 1,
+        "screenshot_ref": "shots/a91f.png"
+    },
+    "payload": {
+        "clock": {
+            "tick_index": 0,
+            "run_seed": "9d2c0000-r21-rederived",
+            "rng_counters": {
+                "bark:npc.crew": 2
+            }
+        },
+        "party": {
+            "active": [
+                "actor.player"
+            ],
+            "bench": [],
+            "leader": "actor.player",
+            "stances": {},
+            "solo_mode": false,
+            "auto_level": {},
+            "flags": {}
+        },
+        "sheets": {
+            "actor.player": {
+                "xp": 0,
+                "level": 1,
+                "bought": {
+                    "PHYSICAL": 14,
+                    "INTERPERSONAL": 16,
+                    "INTRAPERSONAL": 12,
+                    "NATURAL": 12,
+                    "LOGICAL": 10,
+                    "MUSICAL": 10,
+                    "SPATIAL": 10,
+                    "LINGUISTIC": 8
+                },
+                "spent_stat_points": [
+                    "PHYSICAL+1",
+                    "LINGUISTIC-1"
+                ],
+                "learned": [],
+                "armed": {},
+                "pending_picks": [],
+                "vp_frac": 1.0,
+                "battery_segments": 6
+            }
+        },
+        "items": {
+            "inventory": [
+                {
+                    "item_id": "item.torchsword",
+                    "count": 1,
+                    "upgrades": []
+                }
+            ],
+            "slots": {
+                "weapon_right": "item.torchsword"
+            },
+            "containers": {}
+        },
+        "world": {
+            "area_key": "area.first_planet_docks",
+            "entry_point": "entry.docks_pad",
+            "diffs": {
+                "area.first_planet_docks": {
+                    "killed": [],
+                    "looted": {},
+                    "moved": {},
+                    "triggered_once": [
+                        "trg.docks_arrival"
+                    ],
+                    "doors_locked": {},
+                    "doors_unlocked": {},
+                    "discovered": [
+                        "entry.docks_pad"
+                    ],
+                    "unlocked": {},
+                    "stations_enabled": [],
+                    "reaction_fired": []
+                }
+            }
+        },
+        "memory": {
+            "store": {
+                "global": {
+                    "mutiny.stance": "CHOICE.MUTINY.LOYALIST"
+                },
+                "npc.captain": {
+                    "spared": true
+                }
+            },
+            "once_consumed": [],
+            "journal": {
+                "quest.arrival": "entry.landed"
+            }
+        },
+        "suspended": {
+            "dialog": null,
+            "cutscene": null
+        },
+        "profile": {
+            "schema_version": 1,
+            "quickbar": {
+                "actor.player": [
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null,
+                    null
+                ]
+            }
+        },
+        "packs": {
+            "pack.core": "0.1.0",
+            "pack.ch1_docks": "0.1.0"
+        },
+        "combat": {}
+    }
+}

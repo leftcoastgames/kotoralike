@@ -1,0 +1,77 @@
+{
+  "$comment": "pack_manifest.json \u2014 the content-pack manifest seed (spec Chapter 16 \u00a73; D-134/D-137/D-114). One file per pack under content/<pack_id>/manifest.json. The BASE pack is the game; layered packs extend it (D-07's stack). R21: base pack id is pack.core (was 'base' \u2014 the corpus's Ch13 fixture and save packs section say pack.core; a manifest whose id disagrees with its namespace root fails the build). Saves record the full stack and refuse missing/older packs BY NAME (D-114). License ledger: every imported asset carries provenance \u2014 a human author or a licensed source; 'generated' is not an answer the ledger accepts.",
+  "pack_id": "pack.core",
+  "pack_version": "0.1.0",
+  "format_version": 1,
+  "depends_on": [],
+  "save_visible_namespaces": {
+    "$comment": "Save-visible ids are stable public API once shipped (D-134; namespaces per D-146: family.name). R21: tree.torches_and_thorns removed \u2014 it is a declared non-canon demo (Ch3 \u00a76), not save-visible.",
+    "areas": [
+      "area.first_planet*"
+    ],
+    "quests": [
+      "quest.mutiny.*",
+      "quest.first_planet.*"
+    ],
+    "items": [
+      "item.torchsword"
+    ],
+    "flags": [
+      "mutiny.*",
+      "bulkhead.*",
+      "max.*"
+    ],
+    "abilities": [
+      "ability.*"
+    ],
+    "trees": [
+      "tree.soldier",
+      "tree.scientist",
+      "tree.engineer"
+    ]
+  },
+  "license_ledger": [
+    {
+      "asset": "assets/meshes/crew_a.glb",
+      "credit_title": "Crew Assembly A",
+      "provenance": "purchased",
+      "source": "asset-pack 'SciFi Crew Vol.3'",
+      "author": "SciFi Crew Vol.3 (vendor)",
+      "license": "Royalty-free commercial",
+      "purchase_id": "RF-8841",
+      "cohesion_pass": "palette_v1"
+    },
+    {
+      "asset": "assets/audio/vo/mutiny_opening/*.ogg",
+      "credit_title": "Mutiny Opening VO",
+      "provenance": "human",
+      "author": "VA session 2027-03",
+      "license": "work-for-hire",
+      "cohesion_pass": "voice_bus_target"
+    },
+    {
+      "asset": "assets/textures/hull_panels_v2.png",
+      "credit_title": "Hull Panels v2",
+      "provenance": "human",
+      "author": "J. Doe",
+      "license": "in-house"
+    },
+    {
+      "asset": "assets/anim/clips/reignition_draw_*.fbx",
+      "credit_title": "Reignition Draw",
+      "provenance": "human",
+      "author": "anim team",
+      "license": "in-house",
+      "retarget": "shared_skeleton_r1"
+    }
+  ],
+  "credits": {
+    "$comment": "The inline credits system (D-139/D-140, Chapter 16 \u00a712): the ledger row IS the credit \u2014 credit_title + author + license render as the lower third on first encounter; priority P1 visual > P2 music > P3 ambience/SFX (opportunistic); dropped P3 credits re-arm; seen-set persists in the additive 'credits' save section. R21: the queue's constants are FB-CRD-01/02 (feel bible rev 14), not hardcoded."
+  },
+  "lint_gate": {
+    "$comment": "The pack does not build unless the one lint gate (lint_runner.gd) is green \u2014 there is no content-warning tier (D-133).",
+    "required_green": [
+      "lint_runner.gd"
+    ]
+  }
+}

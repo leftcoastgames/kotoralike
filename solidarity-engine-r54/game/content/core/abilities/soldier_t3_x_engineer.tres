@@ -1,0 +1,30 @@
+; ability.soldier_t3_x_engineer — Field Expedience (D-55 soldier tree, tier node). [P] PLACEHOLDER CONTENT
+; (r40 content pass): name + tuning are working values; the Chapter-16
+; final pass replaces them. Ids are pinned (trees/saves/tests).
+
+[gd_resource type="Resource" script_class="AbilityData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/effect_data.gd" id="3"]
+
+[sub_resource type="Resource" id="eff_heal0"]
+script = ExtResource("3")
+kind = 4
+amount = 4
+
+[resource]
+script = ExtResource("1")
+id = &"ability.soldier_t3_x_engineer"
+name_key = &"ability.soldier_t3_x_engineer"
+type = 1
+tags = [&"melee"]
+is_weapon_attack = false
+attack_stats = []
+defense_stats = []
+mods = 0
+damage = null
+effects = [SubResource("eff_heal0")]
+arming_triggers = []
+starts_armed = false
+telegraphed = false
+recommended_for = []

@@ -1,0 +1,162 @@
+{
+	"cells": [
+		{
+			"actions_p95_ok": true,
+			"actions_per_tick": 1.0,
+			"battery_mean": 0.0,
+			"difficulty": "STANDARD",
+			"dmg_tiers": {
+				"CRITICAL": 145,
+				"FAIL": 1049,
+				"SUCCESS": 1000,
+				"SUCCESS_PLUS": 904
+			},
+			"effective_stat_delta": 1,
+			"id": "ladder_L1_standard_gearless",
+			"mos_margins": {
+				"0-2": 1000,
+				"3-5": 904,
+				"6+": 145,
+				"<0": 1049
+			},
+			"runs": 400,
+			"ttk_p50": 5,
+			"ttk_p95": 6,
+			"win_rate": 0.965,
+			"win_rate_b": 0.97,
+			"wins": 386
+		},
+		{
+			"actions_p95_ok": true,
+			"actions_per_tick": 1.0,
+			"battery_mean": 0.0,
+			"difficulty": "ELITE",
+			"dmg_tiers": {
+				"CRITICAL": 478,
+				"FAIL": 1543,
+				"SUCCESS": 872,
+				"SUCCESS_PLUS": 694
+			},
+			"effective_stat_delta": -3,
+			"id": "ladder_L1_elite_gearless",
+			"mos_margins": {
+				"0-2": 872,
+				"3-5": 694,
+				"6+": 478,
+				"<0": 1543
+			},
+			"runs": 400,
+			"ttk_p50": 6,
+			"ttk_p95": 6,
+			"win_rate": 0.7475,
+			"win_rate_b": 0.76,
+			"wins": 299
+		},
+		{
+			"actions_p95_ok": true,
+			"actions_per_tick": 1.0,
+			"battery_mean": 0.0,
+			"difficulty": "STANDARD",
+			"dmg_tiers": {
+				"CRITICAL": 2888,
+				"FAIL": 10191,
+				"SUCCESS": 9152,
+				"SUCCESS_PLUS": 7512
+			},
+			"effective_stat_delta": 2,
+			"id": "ladder_L5_standard_starter",
+			"mos_margins": {
+				"0-2": 9152,
+				"3-5": 7512,
+				"6+": 2888,
+				"<0": 10191
+			},
+			"runs": 400,
+			"ttk_p50": 20,
+			"ttk_p95": 27,
+			"win_rate": 0.9525,
+			"win_rate_b": 0.945,
+			"wins": 381
+		},
+		{
+			"actions_p95_ok": true,
+			"actions_per_tick": 1.0,
+			"battery_mean": 0.0,
+			"difficulty": "STANDARD",
+			"dmg_tiers": {
+				"CRITICAL": 1891,
+				"FAIL": 11672,
+				"SUCCESS": 12020,
+				"SUCCESS_PLUS": 8348
+			},
+			"effective_stat_delta": 1,
+			"id": "ladder_L10_standard_endgame",
+			"mos_margins": {
+				"0-2": 12020,
+				"3-5": 8348,
+				"6+": 1891,
+				"<0": 11672
+			},
+			"runs": 400,
+			"ttk_p50": 25,
+			"ttk_p95": 31,
+			"win_rate": 0.9625,
+			"win_rate_b": 0.9675,
+			"wins": 385
+		},
+		{
+			"actions_p95_ok": true,
+			"actions_per_tick": 1.0,
+			"battery_mean": 0.0,
+			"difficulty": "BOSS",
+			"dmg_tiers": {
+				"CRITICAL": 3696,
+				"FAIL": 32104,
+				"SUCCESS": 32115,
+				"SUCCESS_PLUS": 18058
+			},
+			"effective_stat_delta": 0,
+			"id": "ladder_L20_boss_endgame",
+			"mos_margins": {
+				"0-2": 32115,
+				"3-5": 18058,
+				"6+": 3696,
+				"<0": 32104
+			},
+			"runs": 400,
+			"ttk_p50": 62,
+			"ttk_p95": 72,
+			"win_rate": 0.6625,
+			"win_rate_b": 0.6575,
+			"wins": 265
+		}
+	],
+	"elapsed_ms": 130272,
+	"stability": [
+		{
+			"delta": 0.005,
+			"id": "ladder_L1_standard_gearless",
+			"ok": true
+		},
+		{
+			"delta": 0.0125,
+			"id": "ladder_L1_elite_gearless",
+			"ok": true
+		},
+		{
+			"delta": 0.00750000000000006,
+			"id": "ladder_L5_standard_starter",
+			"ok": true
+		},
+		{
+			"delta": 0.005,
+			"id": "ladder_L10_standard_endgame",
+			"ok": true
+		},
+		{
+			"delta": 0.005,
+			"id": "ladder_L20_boss_endgame",
+			"ok": true
+		}
+	]
+}

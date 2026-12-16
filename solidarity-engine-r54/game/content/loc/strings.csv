@@ -1,0 +1,88 @@
+key,en,pirate
+mutiny_root,"The deck is yours, Captain. Say the word.","Th' deck be yers, Cap'n. Say th' word."
+mutiny_opt_loyalist,Stand down. The chain of command holds.,Stand down. Th' chain holds.
+mutiny_opt_rebel,The chain held us back. Take the spire.,Th' chain held us back. Take th' spire.
+mutiny_opt_stand_down,Enough. Blades down before someone does something stupid.,Enough. Blades down afore someone does somethin' stupid.
+mutiny_close_loyalist,Aye. The Captain's orders stand. Back to your posts.,Aye. The Captain's orders stand. Back to yer posts.
+mutiny_close_rebel,Then the spire is ours. We take the bridge at next watch.,Then th' spire be ours. We take th' bridge at next watch.
+mutiny_close_stand_down,Fine. No knife moves tonight. But the Captain owes this crew an answer.,Fine. No knife moves tonight. But th' Captain owes this crew an answer.
+ui.journal,Journal,Log
+ui.characters,Characters,Crew
+ui.abilities,Abilities,Tricks
+ui.map,Map,Chart
+ui.messages,Messages,Signals
+ui.options,Options,Settings
+ui.load,Load,Load
+ui.save,Save,Save
+ui.quit,Quit to Frontend,Quit t' Frontend
+bark.qm_cold,Stock's locked. Captain's orders.,Stock's locked. Cap'n's orders.
+bark.qm_warm,"Medpacs, on the house. For the spire.","Medpacs, gratis. Fer th' spire."
+item.medpac,Medpac,Medpac
+item.frag_grenade,Frag Grenade,Frag Grenade
+ability.basic_strike,Basic Strike,Basic Strike
+ability.reignition,Reignition,Reignition
+ability.engineer_t0_a,"Arc Lash","Arc Lash"
+ability.engineer_t0_b,"Interface Jam","Interface Jam"
+ability.engineer_t0_c,"Coolant Vent","Coolant Vent"
+ability.engineer_t1_a,"Overcharge Loop","Overcharge Loop"
+ability.engineer_t1_b,"Circuit Snare","Circuit Snare"
+ability.engineer_t1_c,"Ground Fault","Ground Fault"
+ability.engineer_t1_d,"Power Draw","Power Draw"
+ability.engineer_t2_a,"Arc Cascade","Arc Cascade"
+ability.engineer_t2_b,"Lockout Spike","Lockout Spike"
+ability.engineer_t2_x_soldier,"Breacher's Insight","Breacher's Insight"
+ability.engineer_t3_a,"Chain Discharge","Chain Discharge"
+ability.engineer_t3_b,"Magnetic Slam","Magnetic Slam"
+ability.engineer_t3_c,"System Shock","System Shock"
+ability.engineer_t3_x_scientist,"Field Triage","Field Triage"
+ability.engineer_t4_a,"Meltdown Sequence","Meltdown Sequence"
+ability.engineer_t4_b,"Overclock Sheath","Overclock Sheath"
+ability.engineer_t4_c,"Static Prison","Static Prison"
+ability.engineer_t5_a,"Reactor Purge","Reactor Purge"
+ability.engineer_t5_b,"Ion Wave","Ion Wave"
+ability.engineer_t5_c,"Ghost Protocol","Ghost Protocol"
+ability.scientist_t0_a,"Steady Pulse","Steady Pulse"
+ability.scientist_t0_b,"Field Patch","Field Patch"
+ability.scientist_t0_c,"Pain Buffer","Pain Buffer"
+ability.scientist_t1_a,"Neural Dampener","Neural Dampener"
+ability.scientist_t1_b,"Field Sutures","Field Sutures"
+ability.scientist_t1_c,"Defib Charge","Defib Charge"
+ability.scientist_t1_d,"Sedative Cloud","Sedative Cloud"
+ability.scientist_t2_a,"Second Wind","Second Wind"
+ability.scientist_t2_b,"Neural Lash","Neural Lash"
+ability.scientist_t2_x_engineer,"Borrowed Vigor","Borrowed Vigor"
+ability.scientist_t3_a,"Mass Field Patch","Mass Field Patch"
+ability.scientist_t3_b,"Guardian Reflex","Guardian Reflex"
+ability.scientist_t3_c,"Chemical Edge","Chemical Edge"
+ability.scientist_t3_x_soldier,"Adrenal Backlash","Adrenal Backlash"
+ability.scientist_t4_a,"Full Resuscitation","Full Resuscitation"
+ability.scientist_t4_b,"Restorative Field","Restorative Field"
+ability.scientist_t4_c,"Neural Overload","Neural Overload"
+ability.scientist_t5_a,"Miracle Worker","Miracle Worker"
+ability.scientist_t5_b,"Rebirth Protocol","Rebirth Protocol"
+ability.scientist_t5_c,"Field Commander","Field Commander"
+ability.soldier_t0_a,"Riposte Line","Riposte Line"
+ability.soldier_t0_b,"Point Blank","Point Blank"
+ability.soldier_t0_c,"Shoulder the Line","Shoulder the Line"
+ability.soldier_t1_a,"Breach Jab","Breach Jab"
+ability.soldier_t1_b,"Braced Volley","Braced Volley"
+ability.soldier_t1_c,"Follow Through","Follow Through"
+ability.soldier_t1_d,"Cover Fire","Cover Fire"
+ability.soldier_t2_a,"Focused Onslaught","Focused Onslaught"
+ability.soldier_t2_b,"Guardbreak","Guardbreak"
+ability.soldier_t2_x_scientist,"Sparring Instincts","Sparring Instincts"
+ability.soldier_t3_a,"Point Strike","Point Strike"
+ability.soldier_t3_b,"Sweeping Arc","Sweeping Arc"
+ability.soldier_t3_c,"Marksman's Hold","Marksman's Hold"
+ability.soldier_t3_x_engineer,"Field Expedience","Field Expedience"
+ability.soldier_t4_a,"Executioner's Bearing","Executioner's Bearing"
+ability.soldier_t4_b,"Iron Tempo","Iron Tempo"
+ability.soldier_t4_c,"Suppressing Volley","Suppressing Volley"
+ability.soldier_t5_a,"Decapitating Blow","Decapitating Blow"
+ability.soldier_t5_b,"Last Line","Last Line"
+ability.soldier_t5_c,"Vanguard Doctrine","Vanguard Doctrine"
+comp_witch_line,"The spire hums tonight, Captain. Keep your bulkhead keys close.","The spire hums tonight, Captain. Keep your bulkhead keys close."
+comp_engineer_line,"If a bulkhead refuses you, bring it to me — LOGICAL opens doors.","If a bulkhead refuses you, bring it to me — LOGICAL opens doors."
+cre.boarder_raider,"Boarder Raider","Boarder Raider"
+cre.boarder_elite,"Boarder Elite","Boarder Elite"
+dlg.generic_exit,"I'll be going now.","I'll be going now."

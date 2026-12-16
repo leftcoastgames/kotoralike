@@ -1,0 +1,331 @@
+{
+    "format_version": 2,
+    "encryption": null,
+    "payload_sha256": "bd8861c22f7feb54f73dae42e054fed52932d7f25405442fe796cc624f51dbfa",
+    "meta": {
+        "save_id": "quicksave",
+        "kind": "MANUAL",
+        "trigger": "quick_save",
+        "slot": "slot_1",
+        "area": "spire.bunk_room",
+        "entry": "entry_from_corridor"
+    },
+    "payload": {
+        "clock": {
+            "tick_index": 10,
+            "run_seed": 20261125,
+            "rng_counters": {}
+        },
+        "party": {
+            "active": [
+                "actor.player",
+                "npc.witch",
+                "npc.engineer"
+            ],
+            "bench": [],
+            "leader": "actor.player",
+            "stances": {
+                "actor.player": 0,
+                "npc.witch": 1,
+                "npc.engineer": 0
+            },
+            "solo_mode": true,
+            "auto_level": {},
+            "flags": {}
+        },
+        "sheets": {
+            "actor.player": {
+                "id": "actor.player",
+                "display": "The Captain",
+                "level": 1,
+                "xp": 0,
+                "stats": {
+                    "PHYSICAL": 14,
+                    "SPATIAL": 12,
+                    "INTRAPERSONAL": 10,
+                    "INTERPERSONAL": 12,
+                    "LOGICAL": 13,
+                    "NATURAL": 16,
+                    "MUSICAL": 10,
+                    "LINGUISTIC": 10
+                },
+                "learned": [
+                    "ability.sparking_iron",
+                    "ability.bulkhead_cut",
+                    "ability.scientist_t3_x_soldier",
+                    "ability.reignition"
+                ],
+                "spent_stat_points": [],
+                "pending_picks": [],
+                "vp_frac": 1.0,
+                "battery_segments": 6,
+                "armed": {},
+                "weapon_id": "item.torchsword",
+                "initiative": 0,
+                "queue": [],
+                "current_target": "",
+                "stealth_mode": 0,
+                "move_mode": "run",
+                "perceived": {},
+                "position": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "nav_target": []
+            },
+            "npc.witch": {
+                "id": "npc.witch",
+                "display": "The Witch",
+                "level": 1,
+                "xp": 0,
+                "stats": {
+                    "PHYSICAL": 10,
+                    "SPATIAL": 12,
+                    "INTRAPERSONAL": 14,
+                    "INTERPERSONAL": 12,
+                    "LOGICAL": 10,
+                    "NATURAL": 16,
+                    "MUSICAL": 10,
+                    "LINGUISTIC": 10
+                },
+                "learned": [
+                    "ability.overload_sheath"
+                ],
+                "spent_stat_points": [],
+                "pending_picks": [],
+                "vp_frac": 1.0,
+                "battery_segments": 6,
+                "armed": {},
+                "weapon_id": "",
+                "initiative": 0,
+                "queue": [],
+                "current_target": "",
+                "stealth_mode": 0,
+                "move_mode": "walk",
+                "perceived": {},
+                "position": [
+                    5.13100004196167,
+                    0.0,
+                    -0.338000029325485
+                ],
+                "nav_target": []
+            },
+            "npc.engineer": {
+                "id": "npc.engineer",
+                "display": "The Engineer",
+                "level": 1,
+                "xp": 0,
+                "stats": {
+                    "PHYSICAL": 12,
+                    "SPATIAL": 14,
+                    "INTRAPERSONAL": 10,
+                    "INTERPERSONAL": 10,
+                    "LOGICAL": 16,
+                    "NATURAL": 10,
+                    "MUSICAL": 10,
+                    "LINGUISTIC": 10
+                },
+                "learned": [
+                    "ability.sparking_iron"
+                ],
+                "spent_stat_points": [],
+                "pending_picks": [],
+                "vp_frac": 1.0,
+                "battery_segments": 6,
+                "armed": {},
+                "weapon_id": "",
+                "initiative": 0,
+                "queue": [],
+                "current_target": "",
+                "stealth_mode": 0,
+                "move_mode": "walk",
+                "perceived": {},
+                "position": [
+                    4.72500038146973,
+                    0.0,
+                    2.02800011634827
+                ],
+                "nav_target": []
+            }
+        },
+        "world_services": {
+            "inventory": {
+                "records": {
+                    "party": {
+                        "item.torchsword": {
+                            "count": 1,
+                            "upgrades": []
+                        },
+                        "item.stealth_field_generator": {
+                            "count": 1,
+                            "upgrades": []
+                        },
+                        "item.plating_vest": {
+                            "count": 1,
+                            "upgrades": []
+                        },
+                        "item.medpac": {
+                            "count": 4,
+                            "upgrades": []
+                        },
+                        "item.frag_grenade": {
+                            "count": 2,
+                            "upgrades": []
+                        }
+                    },
+                    "locker_a": {
+                        "item.medpac": {
+                            "count": 1,
+                            "upgrades": []
+                        },
+                        "item.parts": {
+                            "count": 3,
+                            "upgrades": []
+                        }
+                    }
+                },
+                "containers": {
+                    "fixed_locker_a": {
+                        "contents": {
+                            "fixed": [
+                                {
+                                    "item": "item.medpac",
+                                    "count": 2
+                                },
+                                {
+                                    "item": "item.parts",
+                                    "count": 3
+                                }
+                            ]
+                        },
+                        "resolved": false,
+                        "emptied": false
+                    },
+                    "weighted_locker_b": {
+                        "contents": {
+                            "table": [
+                                {
+                                    "item": "item.chem_vial",
+                                    "weight": 60,
+                                    "count": 1
+                                },
+                                {
+                                    "item": "item.reflex_coil",
+                                    "weight": 30,
+                                    "count": 1
+                                },
+                                {
+                                    "item": "item.torch_upgr",
+                                    "weight": 10,
+                                    "count": 1
+                                }
+                            ]
+                        },
+                        "resolved": false,
+                        "emptied": false
+                    },
+                    "locker_a": {
+                        "contents": {
+                            "fixed": []
+                        },
+                        "resolved": true,
+                        "emptied": true
+                    },
+                    "locker_b": {
+                        "contents": {
+                            "table": [
+                                {
+                                    "item": "item.chem_vial",
+                                    "weight": 60,
+                                    "count": 1
+                                },
+                                {
+                                    "item": "item.reflex_coil",
+                                    "weight": 30,
+                                    "count": 1
+                                }
+                            ]
+                        },
+                        "resolved": false,
+                        "emptied": false
+                    }
+                }
+            },
+            "equipment": {
+                "assignments": {
+                    "actor.player": {
+                        "right_weapon": "item.torchsword",
+                        "belt": "item.stealth_field_generator",
+                        "body": "item.plating_vest"
+                    },
+                    "npc.engineer": {
+                        "right_weapon": "item.torchsword"
+                    }
+                }
+            },
+            "interaction": {
+                "discovered": {
+                    "npc_crew": true,
+                    "npc.witch": true,
+                    "npc.engineer": true,
+                    "bulkhead_armory": true,
+                    "bulkhead_to_corridor": true,
+                    "locker_b": true,
+                    "medprinter": true,
+                    "locker_a": true
+                },
+                "stations_enabled": {}
+            },
+            "watches": {
+                "consumed": {}
+            },
+            "choice_memory": {
+                "store": {
+                    "global": {
+                        "mutiny.stance": "CHOICE.MUTINY.LOYALIST",
+                        "mutiny.supporters": 1
+                    }
+                },
+                "enums": {
+                    "mutiny.stance": [
+                        "CHOICE.MUTINY.LOYALIST",
+                        "CHOICE.MUTINY.REBEL",
+                        "CHOICE.MUTINY.STAND_DOWN"
+                    ]
+                }
+            },
+            "world": {
+                "current_area": "spire.bunk_room",
+                "diffs": {
+                    "spire.bunk_room": {
+                        "killed": [],
+                        "looted": {},
+                        "moved": {},
+                        "triggered_once": [],
+                        "doors": {},
+                        "reaction_fired": []
+                    }
+                },
+                "loaded_enter_done": {
+                    "spire.bunk_room": true
+                }
+            },
+            "encounters": {
+                "active_waves": [],
+                "anchors": {}
+            },
+            "cutscene": {
+                "cursor": {},
+                "playing": false,
+                "entered_from": ""
+            }
+        },
+        "packs": [
+            {
+                "pack_id": "pack.core",
+                "version": "1.0.0"
+            }
+        ]
+    }
+}

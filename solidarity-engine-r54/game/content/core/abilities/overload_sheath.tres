@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="AbilityData" load_steps=4 format=3]
+
+; overload_sheath — the canonical battery purchase (D-14, D-36 rev 2, Ch.2 §4.4).
+; Costs the FULL battery; +2 MOS on the weapon attack it rides. The player can
+; compute the pre-spend odds in the nameplate before committing (Ch.2 §9).
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/damage_profile.gd" id="2"]
+
+[sub_resource type="Resource" id="dmg"]
+script = ExtResource("2")
+base = 6
+type = &"energy"
+
+[resource]
+script = ExtResource("1")
+id = &"ability.overload_sheath"
+name_key = &"ability.overload_sheath"
+type = 1
+tags = [&"melee", &"tech"]
+is_weapon_attack = true
+attack_stats = []
+defense_stats = []
+mods = 2
+damage = SubResource("dmg")
+effects = []
+arming_triggers = []
+starts_armed = false
+telegraphed = false
+recommended_for = []

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="CreatureData" load_steps=2 format=3]
+
+; cre.boarder_elite — the Spire corridor elite (battery telegraph demo, D-32/D-16).
+
+[ext_resource type="Script" path="res://src/data/creature_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"cre.boarder_elite"
+name_key = &"cre.boarder_elite"
+stats = {
+"PHYSICAL": 14, "SPATIAL": 12, "INTRAPERSONAL": 10, "INTERPERSONAL": 12,
+"LOGICAL": 10, "NATURAL": 10, "MUSICAL": 10, "LINGUISTIC": 10
+}
+vp = 60
+weapon = &"item.torchsword"
+bt_tree = &"bt.aggressive_default"
+battery = true
+threat_params = {}
+drops = [{
+"item": "item.frag_grenade", "weight": 25, "count": 1
+}, {
+"item": "item.medpac", "weight": 50, "count": 1
+}]
+xp_bounty = 120
+perception = {"sight_radius": 14.0, "hearing_radius": 8.0}

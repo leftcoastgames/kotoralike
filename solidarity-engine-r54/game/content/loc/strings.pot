@@ -1,0 +1,79 @@
+# Solidarity Engine — TLK export template (D-63 lane)
+# A new locale is data: fill msgstr, add the column, done.
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#. key: mutiny_root
+msgid "The deck is yours, Captain. Say the word."
+msgstr ""
+
+#. key: mutiny_opt_loyalist
+msgid "Stand down. The chain of command holds."
+msgstr ""
+
+#. key: mutiny_opt_rebel
+msgid "The chain held us back. Take the spire."
+msgstr ""
+
+#. key: ui.journal
+msgid "Journal"
+msgstr ""
+
+#. key: ui.characters
+msgid "Characters"
+msgstr ""
+
+#. key: ui.abilities
+msgid "Abilities"
+msgstr ""
+
+#. key: ui.map
+msgid "Map"
+msgstr ""
+
+#. key: ui.messages
+msgid "Messages"
+msgstr ""
+
+#. key: ui.options
+msgid "Options"
+msgstr ""
+
+#. key: ui.load
+msgid "Load"
+msgstr ""
+
+#. key: ui.save
+msgid "Save"
+msgstr ""
+
+#. key: ui.quit
+msgid "Quit to Frontend"
+msgstr ""
+
+#. key: bark.qm_cold
+msgid "Stock's locked. Captain's orders."
+msgstr ""
+
+#. key: bark.qm_warm
+msgid "Medpacs, on the house. For the spire."
+msgstr ""
+
+#. key: item.medpac
+msgid "Medpac"
+msgstr ""
+
+#. key: item.frag_grenade
+msgid "Frag Grenade"
+msgstr ""
+
+#. key: ability.basic_strike
+msgid "Basic Strike"
+msgstr ""
+
+#. key: ability.reignition
+msgid "Reignition"
+msgstr ""
+

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "what_this_is": "v1 tree TOPOLOGY wireframe (D-55) — the machine-checked shape contract for the three v1 trees. Node ids are placeholders; the 60 real abilities are authored in the content pass (Chapter 16) as AbilityData .tres files and referenced by TreeData resources. This file pins: tree count (3), node budget (~20 each), tier span (0-5), crossover band placement (tiers 2 and 3 = round(H/3), round(2H/3) of height 5), and per-band crossover minimums (>=1 per tree per band). Gates are illustrative; final gates follow D-48 row-gate rules. Theme mapping is the working placeholder: Soldier = direct combat, Scientist = support abilities, Engineer = combat powers (soldier/scout/rogue correspondence; commissar/witch/doctor flavor is content, still open).",
+  "height": 5,
+  "crossover_bands": [
+    2,
+    3
+  ],
+  "node_budget": 20,
+  "node_budget_tolerance": 1,
+  "trees": [
+    {
+      "id": "tree.soldier",
+      "placeholder_theme": "direct combat (soldier analog)",
+      "theme_stats": [
+        "PHYSICAL",
+        "SPATIAL"
+      ],
+      "tiers": [
+        {
+          "tier": 0,
+          "nodes": [
+            "soldier.t0.a",
+            "soldier.t0.b",
+            "soldier.t0.c"
+          ]
+        },
+        {
+          "tier": 1,
+          "nodes": [
+            "soldier.t1.a",
+            "soldier.t1.b",
+            "soldier.t1.c",
+            "soldier.t1.d"
+          ]
+        },
+        {
+          "tier": 2,
+          "nodes": [
+            "soldier.t2.a",
+            "soldier.t2.b",
+            "soldier.t2.x_scientist"
+          ],
+          "crossovers": [
+            "soldier.t2.x_scientist"
+          ]
+        },
+        {
+          "tier": 3,
+          "nodes": [
+            "soldier.t3.a",
+            "soldier.t3.b",
+            "soldier.t3.c",
+            "soldier.t3.x_engineer"
+          ],
+          "crossovers": [
+            "soldier.t3.x_engineer"
+          ]
+        },
+        {
+          "tier": 4,
+          "nodes": [
+            "soldier.t4.a",
+            "soldier.t4.b",
+            "soldier.t4.c"
+          ]
+        },
+        {
+          "tier": 5,
+          "nodes": [
+            "soldier.t5.a",
+            "soldier.t5.b",
+            "soldier.t5.c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tree.scientist",
+      "placeholder_theme": "support abilities (scout analog)",
+      "theme_stats": [
+        "LOGICAL",
+        "NATURAL"
+      ],
+      "tiers": [
+        {
+          "tier": 0,
+          "nodes": [
+            "scientist.t0.a",
+            "scientist.t0.b",
+            "scientist.t0.c"
+          ]
+        },
+        {
+          "tier": 1,
+          "nodes": [
+            "scientist.t1.a",
+            "scientist.t1.b",
+            "scientist.t1.c",
+            "scientist.t1.d"
+          ]
+        },
+        {
+          "tier": 2,
+          "nodes": [
+            "scientist.t2.a",
+            "scientist.t2.b",
+            "scientist.t2.x_engineer"
+          ],
+          "crossovers": [
+            "scientist.t2.x_engineer"
+          ]
+        },
+        {
+          "tier": 3,
+          "nodes": [
+            "scientist.t3.a",
+            "scientist.t3.b",
+            "scientist.t3.c",
+            "scientist.t3.x_soldier"
+          ],
+          "crossovers": [
+            "scientist.t3.x_soldier"
+          ]
+        },
+        {
+          "tier": 4,
+          "nodes": [
+            "scientist.t4.a",
+            "scientist.t4.b",
+            "scientist.t4.c"
+          ]
+        },
+        {
+          "tier": 5,
+          "nodes": [
+            "scientist.t5.a",
+            "scientist.t5.b",
+            "scientist.t5.c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tree.engineer",
+      "placeholder_theme": "combat powers (rogue analog)",
+      "theme_stats": [
+        "LOGICAL",
+        "INTERPERSONAL"
+      ],
+      "tiers": [
+        {
+          "tier": 0,
+          "nodes": [
+            "engineer.t0.a",
+            "engineer.t0.b",
+            "engineer.t0.c"
+          ]
+        },
+        {
+          "tier": 1,
+          "nodes": [
+            "engineer.t1.a",
+            "engineer.t1.b",
+            "engineer.t1.c",
+            "engineer.t1.d"
+          ]
+        },
+        {
+          "tier": 2,
+          "nodes": [
+            "engineer.t2.a",
+            "engineer.t2.b",
+            "engineer.t2.x_soldier"
+          ],
+          "crossovers": [
+            "engineer.t2.x_soldier"
+          ]
+        },
+        {
+          "tier": 3,
+          "nodes": [
+            "engineer.t3.a",
+            "engineer.t3.b",
+            "engineer.t3.c",
+            "engineer.t3.x_scientist"
+          ],
+          "crossovers": [
+            "engineer.t3.x_scientist"
+          ]
+        },
+        {
+          "tier": 4,
+          "nodes": [
+            "engineer.t4.a",
+            "engineer.t4.b",
+            "engineer.t4.c"
+          ]
+        },
+        {
+          "tier": 5,
+          "nodes": [
+            "engineer.t5.a",
+            "engineer.t5.b",
+            "engineer.t5.c"
+          ]
+        }
+      ]
+    }
+  ],
+  "$comment": "v1_tree_wireframe.json — r22 schema restoration: the R21 re-derivation flattened this file (tiers/crossover_tiers) and crashed the corpus checker; the r20 shape (height, crossover_bands, per-tier node lists) is the checked contract. The engine's tree lint hardcodes the same numbers and does not read these keys."
+}

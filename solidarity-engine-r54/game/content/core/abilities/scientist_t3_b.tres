@@ -1,0 +1,30 @@
+; ability.scientist_t3_b — Guardian Reflex (D-55 scientist tree, tier node). [P] PLACEHOLDER CONTENT
+; (r40 content pass): name + tuning are working values; the Chapter-16
+; final pass replaces them. Ids are pinned (trees/saves/tests).
+
+[gd_resource type="Resource" script_class="AbilityData" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://src/data/ability.gd" id="1"]
+[ext_resource type="Script" path="res://src/data/effect_data.gd" id="3"]
+
+[sub_resource type="Resource" id="eff_rev0"]
+script = ExtResource("3")
+kind = 5
+amount = 8
+
+[resource]
+script = ExtResource("1")
+id = &"ability.scientist_t3_b"
+name_key = &"ability.scientist_t3_b"
+type = 1
+tags = [&"mental"]
+is_weapon_attack = false
+attack_stats = []
+defense_stats = []
+mods = 0
+damage = null
+effects = [SubResource("eff_rev0")]
+arming_triggers = []
+starts_armed = false
+telegraphed = false
+recommended_for = []

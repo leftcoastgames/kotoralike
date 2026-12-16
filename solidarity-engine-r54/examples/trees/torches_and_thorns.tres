@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+; torches_and_thorns — TreeData demo (Ch3 §6's abridged listing, serialized).
+; Illustrative schema demo themed on the Torchsword; NOT canon content
+; (D-55's v1 taxonomy is tree.soldier/scientist/engineer). Not save-visible
+; (R21 D-3). R21 re-derivation: r20 export lacked the file.
+
+[ext_resource type="Script" path="res://src/data/tree_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "tree.torches_and_thorns"
+name_key = "tree.torches_and_thorns"
+theme_stats = ["PHYSICAL", "NATURAL"]
+nodes = [
+    { "id": "t0_sparking_iron", "ability": "ability.sparking_iron", "tier": 0 },
+    { "id": "t0_reignition", "ability": "ability.reignition", "tier": 0 },
+    { "id": "t0_bulkhead_cut", "ability": "ability.bulkhead_cut", "tier": 0 },
+    { "id": "t1_white_heat", "ability": "ability.white_heat", "tier": 1, "gates": { "in_tree_tier_ge": 0, "count": 1 } },
+    { "id": "t2_second_wind", "ability": "ability.second_wind", "tier": 2, "gates": { "in_tree_tier_ge": 1, "count": 2 } },
+    { "id": "t2_line_breaker", "ability": "ability.line_breaker", "tier": 2, "gates": { "level": 6 }, "crossover": true }
+]

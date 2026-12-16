@@ -1,0 +1,83 @@
+; companion_policy.tres — the companion AI's LimboAI behavior tree (D-03
+; rev 2's port, E-162). Mirrors the four-stance policy's control flow
+; exactly: guards (PlayerOwnsThisTick, in-combat) -> enemy? -> the stance
+; switch (SUPPORT: support leg then ranged; GRENADIER: the grenadier leg
+; (empty stack falls to ranged internally, no safe cluster HOLDS);
+; RANGED; MELEE/default). The leaves delegate to the SAME CompanionBT
+; leg functions — the tree is the driver, the legs are the determinism
+; surface. BTPlayer.update_mode = MANUAL is spec law (Ch4 §5, F-23):
+; phase 4 fires exactly one update(delta) per tick per active tree.
+[gd_resource type="BehaviorTree" load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://src/sim/ai/bt_policy_action.gd" id="1"]
+[ext_resource type="Script" path="res://src/sim/ai/bt_policy_condition.gd" id="2"]
+
+; --- the guards -----------------------------------------------------------------------
+[sub_resource type="BTCondition" id="cond_queue"]
+script = ExtResource("2")
+check_method = &"check_queue_empty"
+
+[sub_resource type="BTCondition" id="cond_combat"]
+script = ExtResource("2")
+check_method = &"check_in_combat"
+
+[sub_resource type="BTCondition" id="cond_enemy"]
+script = ExtResource("2")
+check_method = &"check_is_enemy"
+
+[sub_resource type="BTCondition" id="cond_support"]
+script = ExtResource("2")
+check_method = &"check_stance_support"
+
+[sub_resource type="BTCondition" id="cond_grenadier"]
+script = ExtResource("2")
+check_method = &"check_stance_grenadier"
+
+[sub_resource type="BTCondition" id="cond_ranged"]
+script = ExtResource("2")
+check_method = &"check_stance_ranged"
+
+; --- the leaves (CompanionBT legs) -----------------------------------------------------
+[sub_resource type="BTAction" id="act_support"]
+script = ExtResource("1")
+leg_method = &"_support_leg"
+
+[sub_resource type="BTAction" id="act_ranged"]
+script = ExtResource("1")
+leg_method = &"_ranged_leg"
+
+[sub_resource type="BTAction" id="act_grenadier"]
+script = ExtResource("1")
+leg_method = &"_grenadier_leg"
+
+[sub_resource type="BTAction" id="act_melee"]
+script = ExtResource("1")
+leg_method = &"_melee_leg"
+
+; --- the stance policy (leaf-first: children before parents) ---------------------------
+[sub_resource type="BTSelector" id="sel_support_fallback"]
+children = [SubResource("act_support"), SubResource("act_ranged")]
+
+[sub_resource type="BTSequence" id="seq_support"]
+children = [SubResource("cond_support"), SubResource("sel_support_fallback")]
+
+[sub_resource type="BTSequence" id="seq_grenadier"]
+children = [SubResource("cond_grenadier"), SubResource("act_grenadier")]
+
+[sub_resource type="BTSequence" id="seq_ranged"]
+children = [SubResource("cond_ranged"), SubResource("act_ranged")]
+
+[sub_resource type="BTSelector" id="sel_stance"]
+children = [SubResource("seq_support"), SubResource("seq_grenadier"), SubResource("seq_ranged"), SubResource("act_melee")]
+
+[sub_resource type="BTSequence" id="seq_enemy"]
+children = [SubResource("cond_enemy"), SubResource("act_melee")]
+
+[sub_resource type="BTSelector" id="sel_policy"]
+children = [SubResource("seq_enemy"), SubResource("sel_stance")]
+
+[sub_resource type="BTSequence" id="seq_root"]
+children = [SubResource("cond_queue"), SubResource("cond_combat"), SubResource("sel_policy")]
+
+[resource]
+root_task = SubResource("seq_root")
