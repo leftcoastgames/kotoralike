@@ -1,0 +1,16 @@
+name: CI
+
+# Docs-only repos: no build, no tests — the leak gate and the conformance
+# check ARE the gate.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  secrets:
+    uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
+
+  standards:
+    uses: leftcoastgames/standards/.github/workflows/standards-check.yml@main
