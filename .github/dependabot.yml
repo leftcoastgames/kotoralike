@@ -1,0 +1,8 @@
+# The update watcher: the vendored engine carries its own gates — this
+# repo watches workflows only.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
