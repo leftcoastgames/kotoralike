@@ -22,3 +22,13 @@ Thumbs.db
 # ── Secrets (NEVER commit) ──────────────────────────────────
 .env
 deploy.local.json
+nohup.out
+*.log
+.coverage
+.coverage.*
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+htmlcov/
