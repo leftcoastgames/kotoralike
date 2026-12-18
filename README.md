@@ -11,9 +11,16 @@ the engine gets a proper repo of its own.
 
 ## Layout
 
-- `docs/` — the numbered design vault (Obsidian-friendly)
+- `docs/` — the numbered design sections (plain markdown:
+  `10-game-design/` … `90-reference/`)
 - `solidarity-engine-r54/` — the engine (Godot 4.7.2; `play.sh` launches it;
   its `ci/` and `tools/` hold its own gates)
+
+## Credits
+
+The kotoralike design vault and the solidarity engine are
+Corey Dunaway's (corey@dunaway.io). The fleet conventions live in the
+[standards repo](https://github.com/leftcoastgames/standards).
 
 ## License
 

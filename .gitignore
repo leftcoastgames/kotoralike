@@ -12,17 +12,13 @@ __pycache__/
 node_modules/
 
 # ── Editor / OS cruft ────────────────────────────────────────
-.vscode/
+.vscode/settings.json
 .idea/
 .DS_Store
 Thumbs.db
 *.swp
 *~
-obsidian/
 
 # ── Secrets (NEVER commit) ──────────────────────────────────
 .env
 deploy.local.json
-
-# ── Obsidian UI state (machine-local) ───────────────────────
-.obsidian/workspace.json
