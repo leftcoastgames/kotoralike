@@ -16,7 +16,7 @@ read-only plus housekeeping unless the human revives it.
   `10-game-design/`, `20-tutorial/`, `30-story-and-chapters/`,
   `40-setting/`, `50-characters/`, `60-factions-and-orgs/`,
   `70-locations-and-ships/`, `80-technology/`, `90-reference/` — plus
-  `Home.md`, the tour. Plain markdown, kebab-case dirs.
+  `home.md`, the tour. Plain markdown, kebab-case dirs.
 
 ## The check verb
 
