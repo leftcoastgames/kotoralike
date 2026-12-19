@@ -9,6 +9,7 @@ standardized map) → feature issues (the atoms) → a feature branch
 ## Now
 
 - [x] migrate to the tracker: this ROADMAP, the issues, the stub (#4)
+- [x] the universal gates: the markdown gate (the vendored engine skipped), the docs map, the manifest (#6)
 
 ## Next
 
