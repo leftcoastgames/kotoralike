@@ -29,13 +29,19 @@ def tracked(globs):
 
 def first_heading(path):
     """The first markdown h1, or the filename stem as fallback."""
+    p = Path(path)
+    # Symlinked law files (AGENTS.md -> ../../standards/AGENTS.md) resolve
+    # on a machine with the projects tree and dangle on a fresh clone or
+    # CI — the map must be identical in both, so symlinks never resolve.
+    if p.is_symlink():
+        return f"{p.stem} (law symlink)"
     try:
-        for line in Path(path).read_text(encoding="utf-8", errors="replace").splitlines()[:40]:
+        for line in p.read_text(encoding="utf-8", errors="replace").splitlines()[:40]:
             if line.startswith("# ") and not line.startswith("#!"):
                 return line[2:].strip()
     except OSError:
         pass
-    return Path(path).stem
+    return p.stem
 
 
 def first_comment(path):

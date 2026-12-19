@@ -65,6 +65,8 @@ def main():
         p = Path(doc)
         if p.name.lower() not in CANONICAL and not KEBAB.match(p.name):
             violations.append(f"{doc}: filename off the kebab law")
+        if p.is_symlink():
+            continue  # law symlinks resolve locally and dangle on CI — never lint their content
         try:
             text = p.read_text(encoding="utf-8", errors="replace")
         except OSError:
