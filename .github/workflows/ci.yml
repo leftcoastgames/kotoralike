@@ -9,6 +9,16 @@ on:
   pull_request:
 
 jobs:
+  check:
+    name: check (markdown lint + docs map)
+    runs-on: [self-hosted, linux, x64]
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/markdown_lint.py --skip solidarity-engine-r54
+      - run: python3 tools/docs_map.py --check
+      - run: python3 tools/shell_lint.py
+      - run: python3 tools/asset_attribution_check.py --generated solidarity-engine-r54
+
   secrets:
     uses: leftcoastgames/standards/.github/workflows/secrets-scan.yml@main
 
