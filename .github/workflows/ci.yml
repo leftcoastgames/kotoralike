@@ -10,7 +10,6 @@ on:
 
 jobs:
   check:
-    name: check (markdown lint + docs map)
     runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v7
