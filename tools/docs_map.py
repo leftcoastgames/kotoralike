@@ -30,7 +30,7 @@ def tracked(globs):
 def first_heading(path):
     """The first markdown h1, or the filename stem as fallback."""
     p = Path(path)
-    # Symlinked law files (AGENTS.md -> ../../standards/AGENTS.md) resolve
+    # Symlinked law files (AGENTS.md -> ../standards/AGENTS.md) resolve
     # on a machine with the projects tree and dangle on a fresh clone or
     # CI — the map must be identical in both, so symlinks never resolve.
     if p.is_symlink():
