@@ -1,12 +1,7 @@
 #!/usr/bin/env python3
-"""shell_lint.py — the shell comment-law auditor (AGENTS.md §2, fifth skin).
-
-For every tracked .sh script:
-  - line 1 is a shebang
-  - a `#` comment appears within the first four lines (the skin's
-    header: the script's name and purpose)
-  - the script parses (`bash -n`)
-Exit 1 on any violation.
+"""shell_lint.py — the legacy shell skin auditor, superseded by comment_lint.
+Checks the shebang-or-sourced first line, the header within four lines.
+The bash -n parse rides here; the fleet's older check verbs still call it.
 """
 import subprocess
 import sys
@@ -14,12 +9,14 @@ from pathlib import Path
 
 
 def tracked_scripts():
+    """The sorted tracked .sh paths."""
     out = subprocess.run(["git", "ls-files", "--", "*.sh", "**/*.sh"],
                          capture_output=True, text=True, check=True)
     return sorted(set(line for line in out.stdout.splitlines() if line))
 
 
 def main():
+    """Audit every shell script and exit 1 on any violation."""
     scripts = tracked_scripts()
     violations = []
     for script in scripts:
