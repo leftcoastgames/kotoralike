@@ -13,6 +13,7 @@ jobs:
     runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v7
+      - uses: leftcoastgames/standards/.github/actions/sibling-tools@main
       - run: python3 tools/markdown_lint.py --skip solidarity-engine-r54
       - run: python3 tools/docs_map.py --check
       - run: python3 tools/shell_lint.py
