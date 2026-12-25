@@ -5,6 +5,10 @@ setting, characters, factions, locations, technology, reference) plus
 `solidarity-engine-r54/` — the Godot 4.7 engine built to run it (its own
 README, gates, and phase reports live inside).
 
+[![Documentation Status](https://readthedocs.org/projects/kotoralike/badge/?version=latest)](https://kotoralike.readthedocs.io/en/latest/)
+
+Status: experimental · the design vault and its Godot proof engine
+
 Speculative lane: the vault holds the canon; the engine is the playable
 proof. If the project graduates to active development, it moves lanes and
 the engine gets a proper repo of its own.
