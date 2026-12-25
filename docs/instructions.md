@@ -1,8 +1,6 @@
 # instructions.md — Agent Rules for kotoralike
 
-**mode: archive**
-
-class: game
+class: experimental game
 
 gates: tests on, map on, comments on, a11y on, credits on
 
